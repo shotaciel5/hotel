@@ -1,0 +1,29 @@
+{
+  "name": "resort-demand-observatory",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "data:collect": "python -X utf8 scripts/collect.py",
+    "data:analyze": "python -X utf8 scripts/analyze.py",
+    "data:refresh": "python -X utf8 scripts/collect.py --refresh && python -X utf8 scripts/analyze.py",
+    "test:data": "python -X utf8 -m unittest discover -s tests -v"
+  },
+  "dependencies": {
+    "lucide-react": "1.91.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "recharts": "3.11.3"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "typescript": "7.0.2",
+    "vite": "8.4.3"
+  }
+}

@@ -1,0 +1,135 @@
+[
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002026792.xlsx",
+    "downloaded_at": "2026-12-14T15:49:15.150348+00:00",
+    "sha256": "4db3b346841c0ed52c2be89bce3675dd265a9d96a27f03ab0dfc18d2ca4ef9be",
+    "bytes": 2508690,
+    "retrieval_time_basis": "original download file modification time (initial structure audit)",
+    "source_id": "D1-2019",
+    "title": "宿泊旅行統計調査 2019年 年間確定値",
+    "year": 2019,
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "local_path": "data/raw/stay_2019.xlsx",
+    "tables": [
+      "第4表(年計)",
+      "第4表(1月〜12月)",
+      "第8表(年計)",
+      "第8表(1月〜12月)"
+    ],
+    "usage": "分析・可視化に使用",
+    "definition": "都道府県×年/月×全施設/リゾートホテル、全体/外国人の延べ宿泊者数およびリゾート客室稼働率",
+    "unit": "延べ宿泊者数：人泊、客室稼働率：%",
+    "limitations": [
+      "施設タイプ不詳を含む全施設総数とタイプ別合計は一致しない場合がある",
+      "供給・施設構成の影響を含む",
+      "地域実績は新設ホテル実績ではない",
+      "外国人区分は原統計の定義に従い、訪日客だけを厳密に識別した個票ではない"
+    ]
+  },
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002026766.xlsx",
+    "downloaded_at": "2026-12-14T15:49:14.733271+00:00",
+    "sha256": "bb822ce3f27ddd53165e0e180d4c3afbdf10b545aab101c1c7f3bd53bfc0bd5e",
+    "bytes": 2521255,
+    "retrieval_time_basis": "original download file modification time (initial structure audit)",
+    "source_id": "D1-2023",
+    "title": "宿泊旅行統計調査 2023年 年間確定値",
+    "year": 2023,
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "local_path": "data/raw/stay_2023.xlsx",
+    "tables": [
+      "第4表(年計)",
+      "第4表(1月〜12月)",
+      "第8表(年計)",
+      "第8表(1月〜12月)"
+    ],
+    "usage": "分析・可視化に使用",
+    "definition": "都道府県×年/月×全施設/リゾートホテル、全体/外国人の延べ宿泊者数およびリゾート客室稼働率",
+    "unit": "延べ宿泊者数：人泊、客室稼働率：%",
+    "limitations": [
+      "施設タイプ不詳を含む全施設総数とタイプ別合計は一致しない場合がある",
+      "供給・施設構成の影響を含む",
+      "地域実績は新設ホテル実績ではない",
+      "外国人区分は原統計の定義に従い、訪日客だけを厳密に識別した個票ではない"
+    ]
+  },
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002026764.xlsx",
+    "downloaded_at": "2026-12-14T15:49:14.287593+00:00",
+    "sha256": "2e1adf538381144c4c7428a8ec8dd76c8460d2067a85a043d234ea69eece10fe",
+    "bytes": 2527345,
+    "retrieval_time_basis": "original download file modification time (initial structure audit)",
+    "source_id": "D1-2024",
+    "title": "宿泊旅行統計調査 2024年 年間確定値",
+    "year": 2024,
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "local_path": "data/raw/stay_2024.xlsx",
+    "tables": [
+      "第4表(年計)",
+      "第4表(1月〜12月)",
+      "第8表(年計)",
+      "第8表(1月〜12月)"
+    ],
+    "usage": "分析・可視化に使用",
+    "definition": "都道府県×年/月×全施設/リゾートホテル、全体/外国人の延べ宿泊者数およびリゾート客室稼働率",
+    "unit": "延べ宿泊者数：人泊、客室稼働率：%",
+    "limitations": [
+      "施設タイプ不詳を含む全施設総数とタイプ別合計は一致しない場合がある",
+      "供給・施設構成の影響を含む",
+      "地域実績は新設ホテル実績ではない",
+      "外国人区分は原統計の定義に従い、訪日客だけを厳密に識別した個票ではない"
+    ]
+  },
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002026762.xlsx",
+    "downloaded_at": "2026-12-14T15:49:13.323510+00:00",
+    "sha256": "f248106e23d058ad9f49efd85c80ebb58a41330c1c9556f9c5453cc79ebdef50",
+    "bytes": 2554483,
+    "retrieval_time_basis": "original download file modification time (initial structure audit)",
+    "source_id": "D1-2025",
+    "title": "宿泊旅行統計調査 2025年 年間確定値",
+    "year": 2025,
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "local_path": "data/raw/stay_2025.xlsx",
+    "tables": [
+      "第4表(年計)",
+      "第4表(1月〜12月)",
+      "第8表(年計)",
+      "第8表(1月〜12月)"
+    ],
+    "usage": "分析・可視化に使用",
+    "definition": "都道府県×年/月×全施設/リゾートホテル、全体/外国人の延べ宿泊者数およびリゾート客室稼働率",
+    "unit": "延べ宿泊者数：人泊、客室稼働率：%",
+    "limitations": [
+      "施設タイプ不詳を含む全施設総数とタイプ別合計は一致しない場合がある",
+      "供給・施設構成の影響を含む",
+      "地域実績は新設ホテル実績ではない",
+      "外国人区分は原統計の定義に従い、訪日客だけを厳密に識別した個票ではない"
+    ]
+  },
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002027511.xlsx",
+    "downloaded_at": "2026-12-14T15:49:16.358685+00:00",
+    "sha256": "ed66bb0902fd76b0fe96987a50a7d317f16e6d98a7447eb32e682dbfe733fdad",
+    "bytes": 62182,
+    "retrieval_time_basis": "original download file modification time (initial structure audit)",
+    "source_id": "D2-2025-reference",
+    "title": "旅行・観光消費動向調査 2025年 都道府県別参考集計",
+    "year": 2025,
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shohidoko.html",
+    "local_path": "data/raw/travel_2025.xlsx",
+    "tables": [
+      "表2-1",
+      "表2-2",
+      "表2-3"
+    ],
+    "usage": "取得・表章確認済み。今回の指標計算には不使用",
+    "definition": "日本人・観光レクリエーション目的の都道府県別訪問者数・費目別消費。宿泊客と日帰り客を含む",
+    "unit": "訪問者数：万人、消費単価：万円/人、消費額：億円",
+    "limitations": [
+      "表2-1注1・2は宿泊客・日帰り客を含むと明記",
+      "宿泊旅行限定の単価・泊数ではない",
+      "H2転換率・H5宿泊旅行費やADRの分母に使わない"
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-12-14T16:10:07.718205+00:00",
+  "annual_rows": 188,
+  "monthly_rows": 2256,
+  "missing_cells": [],
+  "quality_checks": [
+    "47 prefectures per sheet",
+    "audited column headers and units",
+    "nonnegative values",
+    "occupancy 0..100",
+    "part <= total",
+    "prefecture sum vs official national count (rounding tolerance 250 person-nights)",
+    "original SHA-256 receipts"
+  ]
+}
