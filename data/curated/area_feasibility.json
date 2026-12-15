@@ -1,0 +1,27 @@
+{
+  "review_date": "2026-12-16",
+  "ofc_figure": {
+    "source_id": "OFC-2025-hotels",
+    "source_sha256": "0c99c5ff466fc835b712bfcafbece85b1bfe7677185a24de5032c5a9dc879daf",
+    "pdf_page": 12,
+    "printed_page": 11,
+    "figure": "図表11 地区別リゾートホテル",
+    "method": "pypdfのレイアウト抽出とPDF画像を目視照合。地区名とグラフ上の各年・ADR・OCC・RevPARの対応を確認。更新時はハッシュ変更を検出して停止。",
+    "population": "2021〜2025年度に継続提供したリゾート33ホテル。県内リゾートホテルの全数ではない。公表の地区定義を保持。恩納村周辺を村単独や北部全体に読み替えない。",
+    "rate_definition": "宿泊収入にはサービス料と分離不能な食事料金を含む。税の扱いはこの資料の定義欄に明示なし。45,000円条件の税・食事範囲も未指定。",
+    "districts": [
+      {"id": "onna", "name": "恩納村周辺", "values": [[2023, 36056, 59.5, 21454], [2024, 38277, 65.8, 25189], [2025, 38009, 71.1, 27028]]},
+      {"id": "north_other", "name": "北部（恩納村周辺除く）", "values": [[2023, 20509, 71.3, 14629], [2024, 21595, 78.3, 16907], [2025, 22620, 78.4, 17744]]},
+      {"id": "central", "name": "中部", "values": [[2023, 25232, 65.7, 16581], [2024, 26207, 67.9, 17790], [2025, 26233, 74.3, 19488]]},
+      {"id": "islands", "name": "宮古・八重山", "values": [[2023, 33286, 59.3, 19752], [2024, 32826, 61.0, 20014], [2025, 33846, 62.5, 21153]]}
+    ]
+  },
+  "land_reviews": [
+    {"id": "ishigaki_hirakubo", "source_id": "LAND-ISHIGAKI", "name": "石垣市平久保", "pref_code": "47", "comparison_area": "宮古・八重山", "district_id": "islands", "extraction": "detail", "area_m2": 38042.03, "asking_yen": 200000000, "source_updated": "2026-12-07", "source_expiry": "2026-12-20", "notes": "広告は6筆・原野。海岸まで600m、空港より北24km。過去の周辺開発許可を当該ホテル計画の許可と扱わない。3万㎡の分割取得、連続した有効敷地、取引継続は未確認。全体購入を仮定する場合は2億円全額を使う。"},
+    {"id": "shirahama_takiguchi", "source_id": "LAND-SHIRAHAMA", "name": "南房総市白浜町滝口", "pref_code": "12", "comparison_area": "房総南部", "district_id": null, "extraction": "listing", "area_m2": 29861, "asking_yen": 300000000, "source_updated": null, "source_expiry": null, "notes": "3万㎡に139㎡不足。約3haへ丸めて適格にしない。住宅・別荘等の一覧中からこの物件の価格と面積を対で確認。掲載更新日は不明、追加用地・分割・ホテル用途の確認なし。"},
+    {"id": "eba_1849", "source_id": "LAND-EBA-index", "name": "今帰仁村オーシャンビュー売地", "pref_code": "47", "comparison_area": "沖縄北部", "district_id": "north_other", "extraction": "eba", "listing_id": "1849", "area_m2": 24435, "asking_yen": 517000000, "source_updated": null, "source_expiry": null, "notes": "3万㎡より小さい。売出総額のみで県の取得相場を推計しない。所在地の表記は一覧のまま。"},
+    {"id": "eba_1778", "source_id": "LAND-EBA-index", "name": "館山市布良", "pref_code": "12", "comparison_area": "房総南部", "district_id": null, "extraction": "eba", "listing_id": "1778", "area_m2": 8352, "asking_yen": 115000000, "source_updated": null, "source_expiry": null, "notes": "面積不足。安い総額でも180室・3万㎡の条件を満たしたとはいえない。"},
+    {"id": "eba_2298", "source_id": "LAND-EBA-index", "name": "芝山町山中", "pref_code": "12", "comparison_area": "千葉北東部（比較対照）", "district_id": null, "extraction": "eba", "listing_id": "2298", "area_m2": 32067.38, "asking_yen": 300000000, "source_updated": null, "source_expiry": null, "notes": "面積は3万㎡以上だが房総南部の候補地ではない。千葉県の安い大規模土地を房総の価格へ転用しない。商品の体験設計・ホテル用途・分割取得は未確認。"},
+    {"id": "eba_538", "source_id": "LAND-EBA-index", "name": "沖縄県国頭郡・事業用地（成約済）", "pref_code": "47", "comparison_area": "詳細不明", "district_id": null, "extraction": "eba", "listing_id": "538", "area_m2": 40333, "asking_yen": null, "source_updated": null, "source_expiry": null, "notes": "一覧に成約済と明記。価格非公開を0円にしない。現在の取得候補として採用しない。"}
+  ]
+}

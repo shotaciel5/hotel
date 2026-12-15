@@ -1,0 +1,445 @@
+[
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002026815.xlsx",
+    "downloaded_at": "2026-12-15T11:37:41.606592+00:00",
+    "sha256": "ca4bfbc98eff34e4ef60698c935887b9979d950970fe1dc7c519a960b91caaea",
+    "bytes": 2549783,
+    "etag": "\"26e817-65dd69427d478\"",
+    "last_modified": "Thu, 15 Oct 2026 01:00:50 GMT",
+    "source_id": "D1-2015",
+    "year": 2015,
+    "title": "宿泊旅行統計調査 2015年 年間確定値",
+    "status": "final",
+    "local_path": "data/raw/stay_2015.xlsx",
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "tables": [
+      "第4表(月別)",
+      "第7表(月別)",
+      "第8表(月別)"
+    ],
+    "usage": "月次履歴・季節性・需要予測・供給固定シナリオ"
+  },
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002026813.xlsx",
+    "downloaded_at": "2026-12-15T11:37:41.801131+00:00",
+    "sha256": "8056e9a9252c73a2e79a1458d13104a680a70b118057a8e5dd0c43f967287476",
+    "bytes": 2507061,
+    "etag": "\"264135-65dd6942ac275\"",
+    "last_modified": "Thu, 15 Oct 2026 01:00:50 GMT",
+    "source_id": "D1-2016",
+    "year": 2016,
+    "title": "宿泊旅行統計調査 2016年 年間確定値",
+    "status": "final",
+    "local_path": "data/raw/stay_2016.xlsx",
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "tables": [
+      "第4表(月別)",
+      "第7表(月別)",
+      "第8表(月別)"
+    ],
+    "usage": "月次履歴・季節性・需要予測・供給固定シナリオ"
+  },
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002026811.xlsx",
+    "downloaded_at": "2026-12-15T11:37:41.997985+00:00",
+    "sha256": "ab4b29922bb75d95f09d2bb95aaed85780ceca84606e5aacfe5c472397a60c1e",
+    "bytes": 2505212,
+    "etag": "\"2639fc-65dd694116a45\"",
+    "last_modified": "Thu, 15 Oct 2026 01:00:48 GMT",
+    "source_id": "D1-2017",
+    "year": 2017,
+    "title": "宿泊旅行統計調査 2017年 年間確定値",
+    "status": "final",
+    "local_path": "data/raw/stay_2017.xlsx",
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "tables": [
+      "第4表(月別)",
+      "第7表(月別)",
+      "第8表(月別)"
+    ],
+    "usage": "月次履歴・季節性・需要予測・供給固定シナリオ"
+  },
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002026795.xlsx",
+    "downloaded_at": "2026-12-15T11:37:42.200585+00:00",
+    "sha256": "49b0253268a0b4e8079c080083b07c5e06c35203f8f503e9f80aaad46ac0809f",
+    "bytes": 2508736,
+    "etag": "\"2647c0-65dd693ee9c3e\"",
+    "last_modified": "Thu, 15 Oct 2026 01:00:46 GMT",
+    "source_id": "D1-2018",
+    "year": 2018,
+    "title": "宿泊旅行統計調査 2018年 年間確定値",
+    "status": "final",
+    "local_path": "data/raw/stay_2018.xlsx",
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "tables": [
+      "第4表(月別)",
+      "第7表(月別)",
+      "第8表(月別)"
+    ],
+    "usage": "月次履歴・季節性・需要予測・供給固定シナリオ"
+  },
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002026792.xlsx",
+    "downloaded_at": "2026-12-14T15:49:15.150348+00:00",
+    "sha256": "4db3b346841c0ed52c2be89bce3675dd265a9d96a27f03ab0dfc18d2ca4ef9be",
+    "bytes": 2508690,
+    "retrieval_time_basis": "original download file modification time (initial structure audit)",
+    "source_id": "D1-2019",
+    "year": 2019,
+    "title": "宿泊旅行統計調査 2019年 年間確定値",
+    "status": "final",
+    "local_path": "data/raw/stay_2019.xlsx",
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "tables": [
+      "第4表(月別)",
+      "第7表(月別)",
+      "第8表(月別)"
+    ],
+    "usage": "月次履歴・季節性・需要予測・供給固定シナリオ"
+  },
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002026786.xlsx",
+    "downloaded_at": "2026-12-15T11:37:42.589034+00:00",
+    "sha256": "5d872eea96857ed9cd94c3e9245565f67f4e0ae90ec5c140b848df3edc92cffc",
+    "bytes": 2457733,
+    "etag": "\"258085-65dd6943a3387\"",
+    "last_modified": "Thu, 15 Oct 2026 01:00:51 GMT",
+    "source_id": "D1-2020",
+    "year": 2020,
+    "title": "宿泊旅行統計調査 2020年 年間確定値",
+    "status": "final",
+    "local_path": "data/raw/stay_2020.xlsx",
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "tables": [
+      "第4表(月別)",
+      "第7表(月別)",
+      "第8表(月別)"
+    ],
+    "usage": "月次履歴・季節性・需要予測・供給固定シナリオ"
+  },
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002026777.xlsx",
+    "downloaded_at": "2026-12-15T11:37:42.789199+00:00",
+    "sha256": "9ad9ce81af8338f28e11bc89eb71f537651835ea4c0d787ae3ee734b56d87fb9",
+    "bytes": 2453784,
+    "etag": "\"257118-65dd69414d542\"",
+    "last_modified": "Thu, 15 Oct 2026 01:00:49 GMT",
+    "source_id": "D1-2021",
+    "year": 2021,
+    "title": "宿泊旅行統計調査 2021年 年間確定値",
+    "status": "final",
+    "local_path": "data/raw/stay_2021.xlsx",
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "tables": [
+      "第4表(月別)",
+      "第7表(月別)",
+      "第8表(月別)"
+    ],
+    "usage": "月次履歴・季節性・需要予測・供給固定シナリオ"
+  },
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002026772.xlsx",
+    "downloaded_at": "2026-12-15T11:37:43.001749+00:00",
+    "sha256": "00aa76ea9b0e697d2b1b400279daf32893f27190ccb5a7b556d28b0aae6508d1",
+    "bytes": 2475566,
+    "etag": "\"25c62e-65dd694215856\"",
+    "last_modified": "Thu, 15 Oct 2026 01:00:49 GMT",
+    "source_id": "D1-2022",
+    "year": 2022,
+    "title": "宿泊旅行統計調査 2022年 年間確定値",
+    "status": "final",
+    "local_path": "data/raw/stay_2022.xlsx",
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "tables": [
+      "第4表(月別)",
+      "第7表(月別)",
+      "第8表(月別)"
+    ],
+    "usage": "月次履歴・季節性・需要予測・供給固定シナリオ"
+  },
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002026766.xlsx",
+    "downloaded_at": "2026-12-14T15:49:14.733271+00:00",
+    "sha256": "bb822ce3f27ddd53165e0e180d4c3afbdf10b545aab101c1c7f3bd53bfc0bd5e",
+    "bytes": 2521255,
+    "retrieval_time_basis": "original download file modification time (initial structure audit)",
+    "source_id": "D1-2023",
+    "year": 2023,
+    "title": "宿泊旅行統計調査 2023年 年間確定値",
+    "status": "final",
+    "local_path": "data/raw/stay_2023.xlsx",
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "tables": [
+      "第4表(月別)",
+      "第7表(月別)",
+      "第8表(月別)"
+    ],
+    "usage": "月次履歴・季節性・需要予測・供給固定シナリオ"
+  },
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002026764.xlsx",
+    "downloaded_at": "2026-12-14T15:49:14.287593+00:00",
+    "sha256": "2e1adf538381144c4c7428a8ec8dd76c8460d2067a85a043d234ea69eece10fe",
+    "bytes": 2527345,
+    "retrieval_time_basis": "original download file modification time (initial structure audit)",
+    "source_id": "D1-2024",
+    "year": 2024,
+    "title": "宿泊旅行統計調査 2024年 年間確定値",
+    "status": "final",
+    "local_path": "data/raw/stay_2024.xlsx",
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "tables": [
+      "第4表(月別)",
+      "第7表(月別)",
+      "第8表(月別)"
+    ],
+    "usage": "月次履歴・季節性・需要予測・供給固定シナリオ"
+  },
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002026762.xlsx",
+    "downloaded_at": "2026-12-14T15:49:13.323510+00:00",
+    "sha256": "f248106e23d058ad9f49efd85c80ebb58a41330c1c9556f9c5453cc79ebdef50",
+    "bytes": 2554483,
+    "retrieval_time_basis": "original download file modification time (initial structure audit)",
+    "source_id": "D1-2025",
+    "year": 2025,
+    "title": "宿泊旅行統計調査 2025年 年間確定値",
+    "status": "final",
+    "local_path": "data/raw/stay_2025.xlsx",
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "tables": [
+      "第4表(月別)",
+      "第7表(月別)",
+      "第8表(月別)"
+    ],
+    "usage": "月次履歴・季節性・需要予測・供給固定シナリオ"
+  },
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002026744.xlsx",
+    "downloaded_at": "2026-12-15T11:37:43.472459+00:00",
+    "sha256": "a438b60dc0895b4d16728bbc7334ce19fc79c529b2701b85583ed152500db46c",
+    "bytes": 366458,
+    "etag": "\"5977a-65dd694314667\"",
+    "last_modified": "Thu, 15 Oct 2026 01:00:50 GMT",
+    "source_id": "D1-2026-01-p2",
+    "year": 2026,
+    "month": 1,
+    "title": "宿泊旅行統計調査 2026年1月 第2次速報",
+    "status": "provisional_2",
+    "local_path": "data/raw/stay_2026_01_provisional.xlsx",
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "tables": [
+      "第4表",
+      "第7表",
+      "第8表"
+    ],
+    "usage": "最新月次観測値。2026年は新層化基準・速報"
+  },
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002026742.xlsx",
+    "downloaded_at": "2026-12-15T11:37:43.615037+00:00",
+    "sha256": "16422ebe4b3f8892ae9eb977a5a46616338f388ec1ad4d3d48996df71aa3f9ba",
+    "bytes": 366648,
+    "etag": "\"59838-65dd694390e90\"",
+    "last_modified": "Thu, 15 Oct 2026 01:00:51 GMT",
+    "source_id": "D1-2026-02-p2",
+    "year": 2026,
+    "month": 2,
+    "title": "宿泊旅行統計調査 2026年2月 第2次速報",
+    "status": "provisional_2",
+    "local_path": "data/raw/stay_2026_02_provisional.xlsx",
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "tables": [
+      "第4表",
+      "第7表",
+      "第8表"
+    ],
+    "usage": "最新月次観測値。2026年は新層化基準・速報"
+  },
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002026740.xlsx",
+    "downloaded_at": "2026-12-15T11:37:43.755483+00:00",
+    "sha256": "66c76be547fe913f73a800d0dbffd01bd802b781cecf4be503709e466978313b",
+    "bytes": 365616,
+    "etag": "\"59430-65dd6943c2b6d\"",
+    "last_modified": "Thu, 15 Oct 2026 01:00:51 GMT",
+    "source_id": "D1-2026-03-p2",
+    "year": 2026,
+    "month": 3,
+    "title": "宿泊旅行統計調査 2026年3月 第2次速報",
+    "status": "provisional_2",
+    "local_path": "data/raw/stay_2026_03_provisional.xlsx",
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "tables": [
+      "第4表",
+      "第7表",
+      "第8表"
+    ],
+    "usage": "最新月次観測値。2026年は新層化基準・速報"
+  },
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002026733.xlsx",
+    "downloaded_at": "2026-12-15T11:37:43.897027+00:00",
+    "sha256": "cd342f2e8739541703a9d109993484a41cc2531f333a95248bd92c27fc8a344a",
+    "bytes": 369531,
+    "etag": "\"5a37b-65dd694127f9c\"",
+    "last_modified": "Thu, 15 Oct 2026 01:00:48 GMT",
+    "source_id": "D1-2026-04-p2",
+    "year": 2026,
+    "month": 4,
+    "title": "宿泊旅行統計調査 2026年4月 第2次速報",
+    "status": "provisional_2",
+    "local_path": "data/raw/stay_2026_04_provisional.xlsx",
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "tables": [
+      "第4表",
+      "第7表",
+      "第8表"
+    ],
+    "usage": "最新月次観測値。2026年は新層化基準・速報"
+  },
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002026728.xlsx",
+    "downloaded_at": "2026-12-15T11:37:44.070005+00:00",
+    "sha256": "8bd7169ee24fc904812deb9d8f1b4ef477abd595c10bb131068702c86eb821dd",
+    "bytes": 366919,
+    "etag": "\"59947-65dd694055879\"",
+    "last_modified": "Thu, 15 Oct 2026 01:00:48 GMT",
+    "source_id": "D1-2026-05-p2",
+    "year": 2026,
+    "month": 5,
+    "title": "宿泊旅行統計調査 2026年5月 第2次速報",
+    "status": "provisional_2",
+    "local_path": "data/raw/stay_2026_05_provisional.xlsx",
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "tables": [
+      "第4表",
+      "第7表",
+      "第8表"
+    ],
+    "usage": "最新月次観測値。2026年は新層化基準・速報"
+  },
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002026747.xlsx",
+    "downloaded_at": "2026-12-15T11:37:44.258106+00:00",
+    "sha256": "8bd0e67764256725273d8d0dedcd0f8362834cd5b96734b37f6aebdb84e418e0",
+    "bytes": 365422,
+    "etag": "\"5936e-65dd6943f34c2\"",
+    "last_modified": "Thu, 15 Oct 2026 01:00:51 GMT",
+    "source_id": "D1-2026-06-p2",
+    "year": 2026,
+    "month": 6,
+    "title": "宿泊旅行統計調査 2026年6月 第2次速報",
+    "status": "provisional_2",
+    "local_path": "data/raw/stay_2026_06_provisional.xlsx",
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "tables": [
+      "第4表",
+      "第7表",
+      "第8表"
+    ],
+    "usage": "最新月次観測値。2026年は新層化基準・速報"
+  },
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002028777.xlsx",
+    "downloaded_at": "2026-12-15T11:37:44.418223+00:00",
+    "sha256": "eb642beb9278514489fa72e9a82ecb6d11519eb425b337ab0bddfdf8d952748d",
+    "bytes": 368810,
+    "etag": "\"5a0aa-65f07abc1e06c\"",
+    "last_modified": "Fri, 30 Oct 2026 05:00:11 GMT",
+    "source_id": "D1-2026-07-p2",
+    "year": 2026,
+    "month": 7,
+    "title": "宿泊旅行統計調査 2026年7月 第2次速報",
+    "status": "provisional_2",
+    "local_path": "data/raw/stay_2026_07_provisional.xlsx",
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "tables": [
+      "第4表",
+      "第7表",
+      "第8表"
+    ],
+    "usage": "最新月次観測値。2026年は新層化基準・速報"
+  },
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002048007.xlsx",
+    "downloaded_at": "2026-12-15T11:37:44.546926+00:00",
+    "sha256": "cca9a337082bb240982572de40dc49b4547c72697eaeeb505e15473b3259b626",
+    "bytes": 369262,
+    "etag": "\"5a26e-6617748d441ba\"",
+    "last_modified": "Mon, 30 Nov 2026 05:00:11 GMT",
+    "source_id": "D1-2026-08-p2",
+    "year": 2026,
+    "month": 8,
+    "title": "宿泊旅行統計調査 2026年8月 第2次速報",
+    "status": "provisional_2",
+    "local_path": "data/raw/stay_2026_08_provisional.xlsx",
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "tables": [
+      "第4表",
+      "第7表",
+      "第8表"
+    ],
+    "usage": "最新月次観測値。2026年は新層化基準・速報"
+  },
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002048264.xlsx",
+    "downloaded_at": "2026-12-15T11:37:44.673579+00:00",
+    "sha256": "2fc6c31211b091cfe723fc79e0a5f9a9e73a764e0579f010b47edc268fdca11b",
+    "bytes": 368502,
+    "etag": "\"59f76-6617748d70c91\"",
+    "last_modified": "Mon, 30 Nov 2026 05:00:11 GMT",
+    "source_id": "D1-2026-09-p2",
+    "year": 2026,
+    "month": 9,
+    "title": "宿泊旅行統計調査 2026年9月 第2次速報",
+    "status": "provisional_2",
+    "local_path": "data/raw/stay_2026_09_provisional.xlsx",
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "tables": [
+      "第4表",
+      "第7表",
+      "第8表"
+    ],
+    "usage": "最新月次観測値。2026年は新層化基準・速報"
+  },
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002026700.pdf",
+    "downloaded_at": "2026-12-15T11:37:44.773893+00:00",
+    "sha256": "04b0c7c63d95d60953653dc50191a551718f67f9b09852a0a41fe631a582e6af",
+    "bytes": 118269,
+    "source_id": "D1-method-2026",
+    "year": 2026,
+    "title": "2026年1月の層化基準見直し",
+    "status": "methodology",
+    "local_path": "data/raw/method_2026.pdf",
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "pages": [
+      1
+    ],
+    "tables": [],
+    "usage": "従業者数から客室数への層化変更、都道府県別抽出率。数値系列の接続上の注意に使用。"
+  },
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002048261.pdf",
+    "downloaded_at": "2026-12-15T11:37:44.985812+00:00",
+    "sha256": "bb865d5998d258969e6975c046fa0330486bb3addf87bd2396612c57ca6f599f",
+    "bytes": 958925,
+    "source_id": "D1-release-202609",
+    "year": 2026,
+    "title": "2026年9月第2次速報の報道発表",
+    "status": "methodology",
+    "local_path": "data/raw/release_202609.pdf",
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "tables": [],
+    "usage": "第2次速報の全国値・公表範囲・調査変更の注記を照合。数値の自動抽出は対応するExcelを使用。"
+  }
+]

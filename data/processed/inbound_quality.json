@@ -1,0 +1,13 @@
+{
+  "generated_at": "2026-12-15T12:07:55.817115+00:00",
+  "monthly_rows": 6627,
+  "latest_period": "2026-09",
+  "missing_cells": [],
+  "checks": [
+    "47 prefectures per source period",
+    "type/group header checks",
+    "part <= total",
+    "occupancy 0..100",
+    "unique period/prefecture"
+  ]
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/data/L01/L01-26//L01-26_GML.zip",
+    "downloaded_at": "2026-12-15T14:25:08.315900+00:00",
+    "sha256": "fad8bbe76d25b682ccf761a492ddc2de001e0345569e044481d62ea84233faf8",
+    "bytes": 20898568,
+    "etag": "\"13ee308-6501f93043a40\"",
+    "last_modified": "Thu, 23 Apr 2026 12:13:21 GMT",
+    "source_id": "L01-2026",
+    "title": "国土数値情報 地価公示2026 全国",
+    "landing_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L01-2026.html",
+    "local_path": "data/raw/land_price_2026.zip",
+    "usage": "利用現況・価格・地積・所在地による個別参考地点の照合。売買価格の推定に直結させない"
+  },
+  {
+    "url": "https://www.mlit.go.jp/kankocho/content/002015008.xlsx",
+    "downloaded_at": "2026-12-15T14:25:08.492541+00:00",
+    "sha256": "6c90c808215a1adfafe1a65683a382aa482fbd05c6d386402a2130ea8e1fe566",
+    "bytes": 194508,
+    "etag": "\"2f7cc-65822aa40c73d\"",
+    "last_modified": "Mon, 03 Aug 2026 11:16:08 GMT",
+    "source_id": "D1-area-2025",
+    "title": "宿泊旅行統計2025 広域市町村130区分",
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "local_path": "data/raw/stay_area_2025.xlsx",
+    "usage": "県内の需要偏在を確認する全施設参考表"
+  }
+]

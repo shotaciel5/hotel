@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { lazy, Suspense, useEffect, useMemo, useState } from "react";
 import {
   ArrowDownToLine,
   ArrowRight,
@@ -88,7 +88,14 @@ type Dataset = {
   hypotheses: Hypothesis[];
   sources: Source[];
 };
-type View = "overview" | "hypotheses" | "sources";
+const InboundAnalysis = lazy(() => import("./InboundAnalysis"));
+const InvestmentAnalysis = lazy(() => import("./InvestmentAnalysis"));
+const AreaFeasibility = lazy(() => import("./AreaFeasibility"));
+type View = "overview" | "hypotheses" | "sources" | "inbound" | "investment" | "feasibility";
+const hashView = (): View => {
+  const hash = location.hash.slice(1);
+  return ["feasibility", "investment", "inbound", "hypotheses", "sources"].includes(hash) ? hash as View : "overview";
+};
 const number = (value: Nullable | undefined, digits = 0) =>
   value == null
     ? "—"
@@ -118,7 +125,19 @@ const sum = (values: Nullable[]) => {
 export default function App() {
   const [data, setData] = useState<Dataset | null>(null);
   const [error, setError] = useState("");
-  const [view, setView] = useState<View>("overview");
+  const [view, setView] = useState<View>(hashView);
+  useEffect(() => {
+    const change = () => setView(hashView());
+    addEventListener("hashchange", change);
+    return () => removeEventListener("hashchange", change);
+  }, []);
+  useEffect(() => {
+    history.replaceState(
+      null,
+      "",
+      view === "overview" ? location.pathname + location.search : `#${view}`,
+    );
+  }, [view]);
   const [year, setYear] = useState(2025);
   const [selected, setSelected] = useState("47");
   const [search, setSearch] = useState("");
@@ -307,6 +326,14 @@ export default function App() {
         </div>
         <div className="nav-label">ANALYSIS WORKSPACE</div>
         <nav aria-label="メインナビゲーション">
+          <button className={view === "feasibility" ? "nav-item active" : "nav-item"} onClick={() => setView("feasibility")}>
+            <MapPin size={18} />
+            エリア・価格帯を検証
+          </button>
+          <button className={view === "investment" ? "nav-item active" : "nav-item"} onClick={() => setView("investment")}>
+            <SlidersHorizontal size={18} />
+            出店条件と県比較
+          </button>
           <button
             className={view === "overview" ? "nav-item active" : "nav-item"}
             onClick={() => setView("overview")}
@@ -314,6 +341,13 @@ export default function App() {
             <BarChart3 size={18} />
             需要ダッシュボード
             <ChevronRight className="nav-arrow" size={14} />
+          </button>
+          <button
+            className={view === "inbound" ? "nav-item active" : "nav-item"}
+            onClick={() => setView("inbound")}
+          >
+            <Globe2 size={18} />
+            インバウンド分析
           </button>
           <button
             className={view === "hypotheses" ? "nav-item active" : "nav-item"}
@@ -334,7 +368,9 @@ export default function App() {
           <span className="tiny-label">CURRENT PHASE</span>
           <div>
             <span className="status-dot" />
-            01 / 全国の需要を比較
+            {view === "feasibility" ? "04 / エリア・価格・用地" : view === "investment" ? "03 / 出店条件から比較" : view === "inbound"
+              ? "02 / インバウンドを深掘り"
+              : "01 / 全国の需要を比較"}
           </div>
           <p>
             47都道府県の実績から、
@@ -362,11 +398,13 @@ export default function App() {
             新規出店リサーチ
             <ChevronRight size={13} />
             <span>
-              {view === "overview"
+              {view === "feasibility" ? "エリア・価格帯を検証" : view === "investment" ? "出店条件と県比較" : view === "overview"
                 ? "需要ダッシュボード"
-                : view === "hypotheses"
-                  ? "仮説の検証"
-                  : "データと出典"}
+                : view === "inbound"
+                  ? "インバウンド分析"
+                  : view === "hypotheses"
+                    ? "仮説の検証"
+                    : "データと出典"}
             </span>
           </div>
           <span className="local-badge">
@@ -377,20 +415,28 @@ export default function App() {
         <main>
           <div className="page-heading">
             <div>
-              <div className="eyebrow">JAPAN RESORT MARKET / PHASE 01</div>
+              <div className="eyebrow">
+                {view === "feasibility" ? "AREA FEASIBILITY / PHASE 04" : view === "investment" ? "INVESTMENT CONDITIONS / PHASE 03" : view === "inbound"
+                  ? "INBOUND DEMAND / PHASE 02"
+                  : "JAPAN RESORT MARKET / PHASE 01"}
+              </div>
               <h1>
-                {view === "overview"
+                {view === "feasibility" ? "県平均の先へ。価格と土地の根拠を確かめる。" : view === "investment" ? "180室の出店を、成立条件から考える。" : view === "overview"
                   ? "次のリゾートを、データから。"
-                  : view === "hypotheses"
-                    ? "問いを立て、実績で確かめる。"
-                    : "すべての数字に、確かな出典を。"}
+                  : view === "inbound"
+                    ? "外国人需要は、地域の空室を埋めるか。"
+                    : view === "hypotheses"
+                      ? "問いを立て、実績で確かめる。"
+                      : "すべての数字に、確かな出典を。"}
               </h1>
               <p>
-                {view === "overview"
+                {view === "feasibility" ? "実際に売れた単価と稼働率、用地の総額と面積を照合し、候補エリアを絞り込む。" : view === "investment" ? "需要規模・通年性・許容地価をつなげ、県選定の根拠と未検証の条件を比較する。" : view === "overview"
                   ? "全国47都道府県の宿泊需要を、規模・稼働率・季節性から読み解く。"
-                  : view === "hypotheses"
-                    ? "検証できた範囲と、これから確かめることを明らかにします。"
-                    : "取得した原本・集計の定義・利用上の制約を確認できます。"}
+                  : view === "inbound"
+                    ? "季節性の検証、県別の成長、1年先の条件付き予測をつなげる。"
+                    : view === "hypotheses"
+                      ? "検証できた範囲と、これから確かめることを明らかにします。"
+                      : "取得した原本・集計の定義・利用上の制約を確認できます。"}
               </p>
             </div>
             <span className="research-badge">
@@ -399,45 +445,67 @@ export default function App() {
             </span>
           </div>
 
-          <div className="toolbar">
-            <div className="period-picker">
-              <span>分析対象年</span>
-              <label>
-                <select
-                  aria-label="分析対象年"
-                  value={year}
-                  onChange={(event) => setYear(Number(event.target.value))}
+          {view !== "inbound" && view !== "investment" && view !== "feasibility" && (
+            <div className="toolbar">
+              <div className="period-picker">
+                <span>分析対象年</span>
+                <label>
+                  <select
+                    aria-label="分析対象年"
+                    value={year}
+                    onChange={(event) => setYear(Number(event.target.value))}
+                  >
+                    {[...data.meta.years]
+                      .sort((a, b) => b - a)
+                      .map((value) => (
+                        <option key={value} value={value}>
+                          {value}年
+                        </option>
+                      ))}
+                  </select>
+                  <ChevronDown size={14} />
+                </label>
+                <span className="confirmed-badge">年間確定値</span>
+              </div>
+              <div className="toolbar-right">
+                <span className="update-date">
+                  データ生成{" "}
+                  {date && !Number.isNaN(date.getTime())
+                    ? date.toLocaleDateString("ja-JP")
+                    : data.meta.generated_at}
+                </span>
+                <a
+                  className="download-button"
+                  href="/data/metrics.csv"
+                  title="全対象年・全47都道府県の分析指標を出力"
+                  download
                 >
-                  {[...data.meta.years]
-                    .sort((a, b) => b - a)
-                    .map((value) => (
-                      <option key={value} value={value}>
-                        {value}年
-                      </option>
-                    ))}
-                </select>
-                <ChevronDown size={14} />
-              </label>
-              <span className="confirmed-badge">年間確定値</span>
+                  <ArrowDownToLine size={15} />
+                  分析CSV
+                </a>
+              </div>
             </div>
-            <div className="toolbar-right">
-              <span className="update-date">
-                データ生成{" "}
-                {date && !Number.isNaN(date.getTime())
-                  ? date.toLocaleDateString("ja-JP")
-                  : data.meta.generated_at}
-              </span>
-              <a
-                className="download-button"
-                href="/data/metrics.csv"
-                title="全対象年・全47都道府県の分析指標を出力"
-                download
-              >
-                <ArrowDownToLine size={15} />
-                分析CSV
-              </a>
-            </div>
-          </div>
+          )}
+
+          {view === "investment" && (
+            <Suspense fallback={<p className="panel-footnote">出店条件の比較画面を読み込んでいます…</p>}>
+              <InvestmentAnalysis />
+            </Suspense>
+          )}
+          {view === "feasibility" && (
+            <Suspense fallback={<p className="panel-footnote">候補エリアの証拠を読み込んでいます…</p>}>
+              <AreaFeasibility />
+            </Suspense>
+          )}
+          {view === "inbound" && (
+            <Suspense
+              fallback={
+                <p className="panel-footnote">分析画面を読み込んでいます…</p>
+              }
+            >
+              <InboundAnalysis />
+            </Suspense>
+          )}
 
           {view === "hypotheses" && (
             <p className="panel-footnote">
@@ -1160,7 +1228,9 @@ export default function App() {
                       <span className="confirmed-badge">{source.year}年</span>
                     </div>
                     <h3>{source.title}</h3>
-                    {source.usage && <p className="source-usage">{source.usage}</p>}
+                    {source.usage && (
+                      <p className="source-usage">{source.usage}</p>
+                    )}
                     <p>{source.tables?.join(" / ")}</p>
                     <dl>
                       <div>
@@ -1231,7 +1301,11 @@ export default function App() {
             <p>
               需要ポテンシャルの探索。投資採算・個別ホテルの業績を確定する分析ではありません。
             </p>
-            <span>{year} / PHASE 01</span>
+            <span>
+              {view === "feasibility" ? "価格実績・用地原本 / PHASE 04" : view === "investment" ? "2025需要 / 2026地価 / PHASE 03" : view === "inbound"
+                ? "2015–2026 / PHASE 02"
+                : `${year} / PHASE 01`}
+            </span>
           </footer>
         </main>
       </div>

@@ -1,0 +1,1907 @@
+{
+  "meta": {
+    "generated_at": "2026-12-16T01:19:55+09:00",
+    "research_date": "2026-12-16",
+    "status": "価格帯の実績と取得条件の検証。最終出店先は未確定。"
+  },
+  "project": {
+    "rooms": 180,
+    "area_m2": 30000,
+    "construction_yen_per_room": 50000000,
+    "adr_yen_per_roomnight": 45000,
+    "operating_cost_ratio": 0.65,
+    "days": 365,
+    "corporate_capital_yen": 3000000000,
+    "employees": 2500,
+    "existing_properties": 40,
+    "target_return_status": "未定。表示利回りは会社目標ではなく比較用の仮定。",
+    "price_unit_confirmed": "1室1泊45,000円（ユーザー確認済み）"
+  },
+  "districts": [
+    {
+      "id": "onna",
+      "name": "恩納村周辺",
+      "fiscal_year": 2023,
+      "period": "2023年4月〜2024年3月",
+      "adr_yen": 36056,
+      "occupancy_pct": 59.5,
+      "revpar_yen": 21454,
+      "premium_to_45000_pct": 24.805857554914578,
+      "same_revenue_occupancy_pct": 47.675555555555555,
+      "source_id": "OFC-2025-hotels",
+      "source_locator": "PDF12ページ・冊子11ページ・図表11",
+      "rate_definition": "宿泊収入にはサービス料と分離不能な食事料金を含む。税の扱いはこの資料の定義欄に明示なし。45,000円条件の税・食事範囲も未指定。"
+    },
+    {
+      "id": "onna",
+      "name": "恩納村周辺",
+      "fiscal_year": 2024,
+      "period": "2024年4月〜2025年3月",
+      "adr_yen": 38277,
+      "occupancy_pct": 65.8,
+      "revpar_yen": 25189,
+      "premium_to_45000_pct": 17.5640724194686,
+      "same_revenue_occupancy_pct": 55.97555555555556,
+      "source_id": "OFC-2025-hotels",
+      "source_locator": "PDF12ページ・冊子11ページ・図表11",
+      "rate_definition": "宿泊収入にはサービス料と分離不能な食事料金を含む。税の扱いはこの資料の定義欄に明示なし。45,000円条件の税・食事範囲も未指定。"
+    },
+    {
+      "id": "onna",
+      "name": "恩納村周辺",
+      "fiscal_year": 2025,
+      "period": "2025年4月〜2026年3月",
+      "adr_yen": 38009,
+      "occupancy_pct": 71.1,
+      "revpar_yen": 27028,
+      "premium_to_45000_pct": 18.393012181325474,
+      "same_revenue_occupancy_pct": 60.06222222222222,
+      "source_id": "OFC-2025-hotels",
+      "source_locator": "PDF12ページ・冊子11ページ・図表11",
+      "rate_definition": "宿泊収入にはサービス料と分離不能な食事料金を含む。税の扱いはこの資料の定義欄に明示なし。45,000円条件の税・食事範囲も未指定。"
+    },
+    {
+      "id": "north_other",
+      "name": "北部（恩納村周辺除く）",
+      "fiscal_year": 2023,
+      "period": "2023年4月〜2024年3月",
+      "adr_yen": 20509,
+      "occupancy_pct": 71.3,
+      "revpar_yen": 14629,
+      "premium_to_45000_pct": 119.41586620508069,
+      "same_revenue_occupancy_pct": 32.50888888888889,
+      "source_id": "OFC-2025-hotels",
+      "source_locator": "PDF12ページ・冊子11ページ・図表11",
+      "rate_definition": "宿泊収入にはサービス料と分離不能な食事料金を含む。税の扱いはこの資料の定義欄に明示なし。45,000円条件の税・食事範囲も未指定。"
+    },
+    {
+      "id": "north_other",
+      "name": "北部（恩納村周辺除く）",
+      "fiscal_year": 2024,
+      "period": "2024年4月〜2025年3月",
+      "adr_yen": 21595,
+      "occupancy_pct": 78.3,
+      "revpar_yen": 16907,
+      "premium_to_45000_pct": 108.38156980782587,
+      "same_revenue_occupancy_pct": 37.57111111111111,
+      "source_id": "OFC-2025-hotels",
+      "source_locator": "PDF12ページ・冊子11ページ・図表11",
+      "rate_definition": "宿泊収入にはサービス料と分離不能な食事料金を含む。税の扱いはこの資料の定義欄に明示なし。45,000円条件の税・食事範囲も未指定。"
+    },
+    {
+      "id": "north_other",
+      "name": "北部（恩納村周辺除く）",
+      "fiscal_year": 2025,
+      "period": "2025年4月〜2026年3月",
+      "adr_yen": 22620,
+      "occupancy_pct": 78.4,
+      "revpar_yen": 17744,
+      "premium_to_45000_pct": 98.93899204244032,
+      "same_revenue_occupancy_pct": 39.431111111111115,
+      "source_id": "OFC-2025-hotels",
+      "source_locator": "PDF12ページ・冊子11ページ・図表11",
+      "rate_definition": "宿泊収入にはサービス料と分離不能な食事料金を含む。税の扱いはこの資料の定義欄に明示なし。45,000円条件の税・食事範囲も未指定。"
+    },
+    {
+      "id": "central",
+      "name": "中部",
+      "fiscal_year": 2023,
+      "period": "2023年4月〜2024年3月",
+      "adr_yen": 25232,
+      "occupancy_pct": 65.7,
+      "revpar_yen": 16581,
+      "premium_to_45000_pct": 78.34495878249841,
+      "same_revenue_occupancy_pct": 36.846666666666664,
+      "source_id": "OFC-2025-hotels",
+      "source_locator": "PDF12ページ・冊子11ページ・図表11",
+      "rate_definition": "宿泊収入にはサービス料と分離不能な食事料金を含む。税の扱いはこの資料の定義欄に明示なし。45,000円条件の税・食事範囲も未指定。"
+    },
+    {
+      "id": "central",
+      "name": "中部",
+      "fiscal_year": 2024,
+      "period": "2024年4月〜2025年3月",
+      "adr_yen": 26207,
+      "occupancy_pct": 67.9,
+      "revpar_yen": 17790,
+      "premium_to_45000_pct": 71.70984851375586,
+      "same_revenue_occupancy_pct": 39.53333333333333,
+      "source_id": "OFC-2025-hotels",
+      "source_locator": "PDF12ページ・冊子11ページ・図表11",
+      "rate_definition": "宿泊収入にはサービス料と分離不能な食事料金を含む。税の扱いはこの資料の定義欄に明示なし。45,000円条件の税・食事範囲も未指定。"
+    },
+    {
+      "id": "central",
+      "name": "中部",
+      "fiscal_year": 2025,
+      "period": "2025年4月〜2026年3月",
+      "adr_yen": 26233,
+      "occupancy_pct": 74.3,
+      "revpar_yen": 19488,
+      "premium_to_45000_pct": 71.53966378225898,
+      "same_revenue_occupancy_pct": 43.306666666666665,
+      "source_id": "OFC-2025-hotels",
+      "source_locator": "PDF12ページ・冊子11ページ・図表11",
+      "rate_definition": "宿泊収入にはサービス料と分離不能な食事料金を含む。税の扱いはこの資料の定義欄に明示なし。45,000円条件の税・食事範囲も未指定。"
+    },
+    {
+      "id": "islands",
+      "name": "宮古・八重山",
+      "fiscal_year": 2023,
+      "period": "2023年4月〜2024年3月",
+      "adr_yen": 33286,
+      "occupancy_pct": 59.3,
+      "revpar_yen": 19752,
+      "premium_to_45000_pct": 35.191972601093546,
+      "same_revenue_occupancy_pct": 43.89333333333333,
+      "source_id": "OFC-2025-hotels",
+      "source_locator": "PDF12ページ・冊子11ページ・図表11",
+      "rate_definition": "宿泊収入にはサービス料と分離不能な食事料金を含む。税の扱いはこの資料の定義欄に明示なし。45,000円条件の税・食事範囲も未指定。"
+    },
+    {
+      "id": "islands",
+      "name": "宮古・八重山",
+      "fiscal_year": 2024,
+      "period": "2024年4月〜2025年3月",
+      "adr_yen": 32826,
+      "occupancy_pct": 61.0,
+      "revpar_yen": 20014,
+      "premium_to_45000_pct": 37.086455858161216,
+      "same_revenue_occupancy_pct": 44.47555555555556,
+      "source_id": "OFC-2025-hotels",
+      "source_locator": "PDF12ページ・冊子11ページ・図表11",
+      "rate_definition": "宿泊収入にはサービス料と分離不能な食事料金を含む。税の扱いはこの資料の定義欄に明示なし。45,000円条件の税・食事範囲も未指定。"
+    },
+    {
+      "id": "islands",
+      "name": "宮古・八重山",
+      "fiscal_year": 2025,
+      "period": "2025年4月〜2026年3月",
+      "adr_yen": 33846,
+      "occupancy_pct": 62.5,
+      "revpar_yen": 21153,
+      "premium_to_45000_pct": 32.95514979613543,
+      "same_revenue_occupancy_pct": 47.00666666666667,
+      "source_id": "OFC-2025-hotels",
+      "source_locator": "PDF12ページ・冊子11ページ・図表11",
+      "rate_definition": "宿泊収入にはサービス料と分離不能な食事料金を含む。税の扱いはこの資料の定義欄に明示なし。45,000円条件の税・食事範囲も未指定。"
+    }
+  ],
+  "properties": [
+    {
+      "id": "D84",
+      "name": "フサキビーチリゾートホテル＆ヴィラズ",
+      "pref_code": "47",
+      "rooms": 398,
+      "period": "2025年1〜12月",
+      "complete_12months": true,
+      "room_revenue_yen": 4857011000,
+      "implied_sold_roomnights": 117067.98874692922,
+      "implied_available_roomnights": 145269.98642853522,
+      "adr_yen": 41488.805368473564,
+      "revpar_yen": 33434.373606067486,
+      "occupancy_pct": 80.58649389667298,
+      "premium_to_45000_pct": 8.462992849137363,
+      "same_revenue_occupancy_pct": 74.2986080134833,
+      "source_ids": [
+        "INV-2025H1-data",
+        "INV-2025-data"
+      ],
+      "periods": [
+        {
+          "id": "D84",
+          "name": "フサキビーチリゾートホテル＆ヴィラズ",
+          "pref_code": "47",
+          "location": "沖縄県石垣市",
+          "rooms": 398,
+          "period": "2025-01/06",
+          "days": 181,
+          "room_revenue_yen": 1790620000,
+          "adr_yen": 31874.043486774182,
+          "revpar_yen": 24856.603667508814,
+          "occupancy_pct": 77.9838418612399,
+          "source_id": "INV-2025H1-data",
+          "source_locator": "物件収支!EA25,EA29:31（客室収入は千円）",
+          "rate_definition": "客室収入÷販売客室数。税・食事の完全な調整は未実施。GOP率で指定の費用65%を上書きしない。"
+        },
+        {
+          "id": "D84",
+          "name": "フサキビーチリゾートホテル＆ヴィラズ",
+          "pref_code": "47",
+          "location": "沖縄県石垣市",
+          "rooms": 398,
+          "period": "2025-07/12",
+          "days": 184,
+          "room_revenue_yen": 3066391000,
+          "adr_yen": 50359.52607981606,
+          "revpar_yen": 41872.290023487,
+          "occupancy_pct": 83.14671181996941,
+          "source_id": "INV-2025-data",
+          "source_locator": "物件収支!EA25,EA29:31（客室収入は千円）",
+          "rate_definition": "客室収入÷販売客室数。税・食事の完全な調整は未実施。GOP率で指定の費用65%を上書きしない。"
+        }
+      ],
+      "limit": "既存ブランド・ビーチフロントの個別実績。平久保の候補地とは立地が異なる。期末室数は期間全体の供給固定を保証しない。"
+    },
+    {
+      "id": "D65",
+      "name": "アートホテル石垣島",
+      "pref_code": "47",
+      "rooms": 246,
+      "period": "2025年1〜12月",
+      "complete_12months": true,
+      "room_revenue_yen": 1238326000,
+      "implied_sold_roomnights": 71045.93535384987,
+      "implied_available_roomnights": 89424.91949206256,
+      "adr_yen": 17429.93450409823,
+      "revpar_yen": 13847.66133460053,
+      "occupancy_pct": 79.4475810069429,
+      "premium_to_45000_pct": 158.17652951833713,
+      "same_revenue_occupancy_pct": 30.77258074355673,
+      "source_ids": [
+        "INV-2025H1-data",
+        "INV-2025-data"
+      ],
+      "periods": [
+        {
+          "id": "D65",
+          "name": "アートホテル石垣島",
+          "pref_code": "47",
+          "location": "沖縄県石垣市",
+          "rooms": 246,
+          "period": "2025-01/06",
+          "days": 181,
+          "room_revenue_yen": 522862000,
+          "adr_yen": 15225.598206225794,
+          "revpar_yen": 11790.782906753862,
+          "occupancy_pct": 77.4405231705942,
+          "source_id": "INV-2025H1-data",
+          "source_locator": "物件収支!DH25,DH29:31（客室収入は千円）",
+          "rate_definition": "客室収入÷販売客室数。税・食事の完全な調整は未実施。GOP率で指定の費用65%を上書きしない。"
+        },
+        {
+          "id": "D65",
+          "name": "アートホテル石垣島",
+          "pref_code": "47",
+          "location": "沖縄県石垣市",
+          "rooms": 246,
+          "period": "2025-07/12",
+          "days": 184,
+          "room_revenue_yen": 715464000,
+          "adr_yen": 19492.30123961313,
+          "revpar_yen": 15871.00525732032,
+          "occupancy_pct": 81.42191659272405,
+          "source_id": "INV-2025-data",
+          "source_locator": "物件収支!DH25,DH29:31（客室収入は千円）",
+          "rate_definition": "客室収入÷販売客室数。税・食事の完全な調整は未実施。GOP率で指定の費用65%を上書きしない。"
+        }
+      ],
+      "limit": "既存ブランド・ビーチフロントの個別実績。平久保の候補地とは立地が異なる。期末室数は期間全体の供給固定を保証しない。"
+    },
+    {
+      "id": "kimitsu",
+      "name": "大江戸温泉物語 君津の森",
+      "pref_code": "12",
+      "rooms": 41,
+      "period": "2024年6月〜2025年5月",
+      "complete_12months": true,
+      "adr_yen": 29960.0,
+      "occupancy_pct": 91.1,
+      "revpar_yen": 27293.0,
+      "premium_to_45000_pct": 50.200267022696934,
+      "same_revenue_occupancy_pct": 60.65111111111111,
+      "source_ids": [
+        "NHR-2025May-hotel",
+        "NHR-2025-hotel",
+        "NHR-2024-filing"
+      ],
+      "source_locator": "5月期PDF49ページ、11月期PDF52ページ、2024年有報PDF135ページ",
+      "limit": "41室の内房補助事例。南房総市の180室の根拠ではない。2025/8/29譲渡で直近開示は途切れる。税・食事は目標条件と未調整。"
+    }
+  ],
+  "property_halves": [
+    {
+      "id": "D84",
+      "name": "フサキビーチリゾートホテル＆ヴィラズ",
+      "pref_code": "47",
+      "location": "沖縄県石垣市",
+      "rooms": 398,
+      "period": "2025-01/06",
+      "days": 181,
+      "room_revenue_yen": 1790620000,
+      "adr_yen": 31874.043486774182,
+      "revpar_yen": 24856.603667508814,
+      "occupancy_pct": 77.9838418612399,
+      "source_id": "INV-2025H1-data",
+      "source_locator": "物件収支!EA25,EA29:31（客室収入は千円）",
+      "rate_definition": "客室収入÷販売客室数。税・食事の完全な調整は未実施。GOP率で指定の費用65%を上書きしない。"
+    },
+    {
+      "id": "D65",
+      "name": "アートホテル石垣島",
+      "pref_code": "47",
+      "location": "沖縄県石垣市",
+      "rooms": 246,
+      "period": "2025-01/06",
+      "days": 181,
+      "room_revenue_yen": 522862000,
+      "adr_yen": 15225.598206225794,
+      "revpar_yen": 11790.782906753862,
+      "occupancy_pct": 77.4405231705942,
+      "source_id": "INV-2025H1-data",
+      "source_locator": "物件収支!DH25,DH29:31（客室収入は千円）",
+      "rate_definition": "客室収入÷販売客室数。税・食事の完全な調整は未実施。GOP率で指定の費用65%を上書きしない。"
+    },
+    {
+      "id": "D84",
+      "name": "フサキビーチリゾートホテル＆ヴィラズ",
+      "pref_code": "47",
+      "location": "沖縄県石垣市",
+      "rooms": 398,
+      "period": "2025-07/12",
+      "days": 184,
+      "room_revenue_yen": 3066391000,
+      "adr_yen": 50359.52607981606,
+      "revpar_yen": 41872.290023487,
+      "occupancy_pct": 83.14671181996941,
+      "source_id": "INV-2025-data",
+      "source_locator": "物件収支!EA25,EA29:31（客室収入は千円）",
+      "rate_definition": "客室収入÷販売客室数。税・食事の完全な調整は未実施。GOP率で指定の費用65%を上書きしない。"
+    },
+    {
+      "id": "D65",
+      "name": "アートホテル石垣島",
+      "pref_code": "47",
+      "location": "沖縄県石垣市",
+      "rooms": 246,
+      "period": "2025-07/12",
+      "days": 184,
+      "room_revenue_yen": 715464000,
+      "adr_yen": 19492.30123961313,
+      "revpar_yen": 15871.00525732032,
+      "occupancy_pct": 81.42191659272405,
+      "source_id": "INV-2025-data",
+      "source_locator": "物件収支!DH25,DH29:31（客室収入は千円）",
+      "rate_definition": "客室収入÷販売客室数。税・食事の完全な調整は未実施。GOP率で指定の費用65%を上書きしない。"
+    }
+  ],
+  "kimitsu_monthly": [
+    {
+      "period": "2024-06",
+      "adr_yen": 27046.0,
+      "occupancy_pct": 82.3,
+      "revpar_yen": 22258.0,
+      "source_id": "NHR-2025May-hotel"
+    },
+    {
+      "period": "2024-07",
+      "adr_yen": 29219.0,
+      "occupancy_pct": 88.0,
+      "revpar_yen": 25712.0,
+      "source_id": "NHR-2025May-hotel"
+    },
+    {
+      "period": "2024-08",
+      "adr_yen": 38378.0,
+      "occupancy_pct": 97.2,
+      "revpar_yen": 37303.0,
+      "source_id": "NHR-2025May-hotel"
+    },
+    {
+      "period": "2024-09",
+      "adr_yen": 28283.0,
+      "occupancy_pct": 87.7,
+      "revpar_yen": 24804.0,
+      "source_id": "NHR-2025May-hotel"
+    },
+    {
+      "period": "2024-10",
+      "adr_yen": 26123.0,
+      "occupancy_pct": 91.8,
+      "revpar_yen": 23980.0,
+      "source_id": "NHR-2025May-hotel"
+    },
+    {
+      "period": "2024-11",
+      "adr_yen": 27848.0,
+      "occupancy_pct": 97.9,
+      "revpar_yen": 27263.0,
+      "source_id": "NHR-2025May-hotel"
+    },
+    {
+      "period": "2024-12",
+      "adr_yen": 30168.0,
+      "occupancy_pct": 97.0,
+      "revpar_yen": 29262.0,
+      "source_id": "NHR-2025May-hotel"
+    },
+    {
+      "period": "2025-01",
+      "adr_yen": 29185.0,
+      "occupancy_pct": 90.4,
+      "revpar_yen": 26383.0,
+      "source_id": "NHR-2025May-hotel"
+    },
+    {
+      "period": "2025-02",
+      "adr_yen": 28545.0,
+      "occupancy_pct": 97.2,
+      "revpar_yen": 27745.0,
+      "source_id": "NHR-2025May-hotel"
+    },
+    {
+      "period": "2025-03",
+      "adr_yen": 33762.0,
+      "occupancy_pct": 95.0,
+      "revpar_yen": 32073.0,
+      "source_id": "NHR-2025May-hotel"
+    },
+    {
+      "period": "2025-04",
+      "adr_yen": 28157.0,
+      "occupancy_pct": 87.3,
+      "revpar_yen": 24581.0,
+      "source_id": "NHR-2025May-hotel"
+    },
+    {
+      "period": "2025-05",
+      "adr_yen": 31347.0,
+      "occupancy_pct": 81.2,
+      "revpar_yen": 25453.0,
+      "source_id": "NHR-2025May-hotel"
+    }
+  ],
+  "kimitsu_recent_partial": {
+    "period": "2024年12月〜2025年8月・8/29譲渡まで",
+    "complete_12months": false,
+    "adr_yen": 31137.0,
+    "occupancy_pct": 89.4,
+    "revpar_yen": 27836.0,
+    "missing_months": [
+      "2025-09",
+      "2025-10",
+      "2025-11"
+    ],
+    "source_id": "NHR-2025-hotel"
+  },
+  "land_listings": [
+    {
+      "id": "ishigaki_hirakubo",
+      "source_id": "LAND-ISHIGAKI",
+      "name": "石垣市平久保",
+      "pref_code": "47",
+      "comparison_area": "宮古・八重山",
+      "district_id": "islands",
+      "extraction": "detail",
+      "area_m2": 38042.03,
+      "asking_yen": 200000000,
+      "source_updated": "2026-12-07",
+      "source_expiry": "2026-12-20",
+      "notes": "広告は6筆・原野。海岸まで600m、空港より北24km。過去の周辺開発許可を当該ホテル計画の許可と扱わない。3万㎡の分割取得、連続した有効敷地、取引継続は未確認。全体購入を仮定する場合は2億円全額を使う。",
+      "source_url": "https://www.e-uchina.net/bukken/tochi/t-7987-6250610-0565/detail.html",
+      "source_checked_at": "2026-12-15T15:32:39.618493+00:00",
+      "area_shortfall_m2": 0,
+      "asking_yen_m2": 5257.3429966802505,
+      "land_type": "売出総額。成約価格ではない",
+      "sold": false,
+      "expired": false,
+      "status": "面積条件のみ充足・取得条件未確認",
+      "decision_ready": false,
+      "whole_purchase_case": [
+        {
+          "return_pct": 4,
+          "whole_land_cost_yen": 200000000.0,
+          "investment_yen": 9200000000.0,
+          "required_occupancy_pct": 35.56328670483922,
+          "required_revpar_yen": 16003.47901717765
+        },
+        {
+          "return_pct": 6,
+          "whole_land_cost_yen": 200000000.0,
+          "investment_yen": 9200000000.0,
+          "required_occupancy_pct": 53.344930057258836,
+          "required_revpar_yen": 24005.218525766475
+        },
+        {
+          "return_pct": 8,
+          "whole_land_cost_yen": 200000000.0,
+          "investment_yen": 9200000000.0,
+          "required_occupancy_pct": 71.12657340967844,
+          "required_revpar_yen": 32006.9580343553
+        },
+        {
+          "return_pct": 10,
+          "whole_land_cost_yen": 200000000.0,
+          "investment_yen": 9200000000.0,
+          "required_occupancy_pct": 88.90821676209805,
+          "required_revpar_yen": 40008.69754294412
+        }
+      ]
+    },
+    {
+      "id": "shirahama_takiguchi",
+      "source_id": "LAND-SHIRAHAMA",
+      "name": "南房総市白浜町滝口",
+      "pref_code": "12",
+      "comparison_area": "房総南部",
+      "district_id": null,
+      "extraction": "listing",
+      "area_m2": 29861,
+      "asking_yen": 300000000,
+      "source_updated": null,
+      "source_expiry": null,
+      "notes": "3万㎡に139㎡不足。約3haへ丸めて適格にしない。住宅・別荘等の一覧中からこの物件の価格と面積を対で確認。掲載更新日は不明、追加用地・分割・ホテル用途の確認なし。",
+      "source_url": "https://mapfan.com/realestate/buy-land/address/12234%3A034000/properties",
+      "source_checked_at": "2026-12-15T15:32:39.329938+00:00",
+      "area_shortfall_m2": 139.0,
+      "asking_yen_m2": 10046.549010414923,
+      "land_type": "売出総額。成約価格ではない",
+      "sold": false,
+      "expired": false,
+      "status": "面積不足",
+      "decision_ready": false,
+      "whole_purchase_case": []
+    },
+    {
+      "id": "eba_1849",
+      "source_id": "LAND-EBA-index",
+      "name": "今帰仁村オーシャンビュー売地",
+      "pref_code": "47",
+      "comparison_area": "沖縄北部",
+      "district_id": "north_other",
+      "extraction": "eba",
+      "listing_id": "1849",
+      "area_m2": 24435,
+      "asking_yen": 517000000,
+      "source_updated": null,
+      "source_expiry": null,
+      "notes": "3万㎡より小さい。売出総額のみで県の取得相場を推計しない。所在地の表記は一覧のまま。",
+      "source_url": "https://www.eba-kurako.com/category/property/land",
+      "source_checked_at": "2026-12-15T15:32:37.869915+00:00",
+      "area_shortfall_m2": 5565.0,
+      "asking_yen_m2": 21158.174749334972,
+      "land_type": "売出総額。成約価格ではない",
+      "sold": false,
+      "expired": false,
+      "status": "面積不足",
+      "decision_ready": false,
+      "whole_purchase_case": []
+    },
+    {
+      "id": "eba_1778",
+      "source_id": "LAND-EBA-index",
+      "name": "館山市布良",
+      "pref_code": "12",
+      "comparison_area": "房総南部",
+      "district_id": null,
+      "extraction": "eba",
+      "listing_id": "1778",
+      "area_m2": 8352,
+      "asking_yen": 115000000,
+      "source_updated": null,
+      "source_expiry": null,
+      "notes": "面積不足。安い総額でも180室・3万㎡の条件を満たしたとはいえない。",
+      "source_url": "https://www.eba-kurako.com/category/property/land",
+      "source_checked_at": "2026-12-15T15:32:37.869915+00:00",
+      "area_shortfall_m2": 21648.0,
+      "asking_yen_m2": 13769.157088122605,
+      "land_type": "売出総額。成約価格ではない",
+      "sold": false,
+      "expired": false,
+      "status": "面積不足",
+      "decision_ready": false,
+      "whole_purchase_case": []
+    },
+    {
+      "id": "eba_2298",
+      "source_id": "LAND-EBA-index",
+      "name": "芝山町山中",
+      "pref_code": "12",
+      "comparison_area": "千葉北東部（比較対照）",
+      "district_id": null,
+      "extraction": "eba",
+      "listing_id": "2298",
+      "area_m2": 32067.38,
+      "asking_yen": 300000000,
+      "source_updated": null,
+      "source_expiry": null,
+      "notes": "面積は3万㎡以上だが房総南部の候補地ではない。千葉県の安い大規模土地を房総の価格へ転用しない。商品の体験設計・ホテル用途・分割取得は未確認。",
+      "source_url": "https://www.eba-kurako.com/category/property/land",
+      "source_checked_at": "2026-12-15T15:32:37.869915+00:00",
+      "area_shortfall_m2": 0,
+      "asking_yen_m2": 9355.301243818485,
+      "land_type": "売出総額。成約価格ではない",
+      "sold": false,
+      "expired": false,
+      "status": "比較エリア外の対照例",
+      "decision_ready": false,
+      "whole_purchase_case": []
+    },
+    {
+      "id": "eba_538",
+      "source_id": "LAND-EBA-index",
+      "name": "沖縄県国頭郡・事業用地（成約済）",
+      "pref_code": "47",
+      "comparison_area": "詳細不明",
+      "district_id": null,
+      "extraction": "eba",
+      "listing_id": "538",
+      "area_m2": 40333,
+      "asking_yen": null,
+      "source_updated": null,
+      "source_expiry": null,
+      "notes": "一覧に成約済と明記。価格非公開を0円にしない。現在の取得候補として採用しない。",
+      "source_url": "https://www.eba-kurako.com/category/property/land",
+      "source_checked_at": "2026-12-15T15:32:37.869915+00:00",
+      "area_shortfall_m2": 0,
+      "asking_yen_m2": null,
+      "land_type": "売出総額。成約価格ではない",
+      "sold": true,
+      "expired": false,
+      "status": "成約済・現行候補から除外",
+      "decision_ready": false,
+      "whole_purchase_case": []
+    }
+  ],
+  "ofc_definition": {
+    "source_id": "OFC-2025-hotels",
+    "source_sha256": "0c99c5ff466fc835b712bfcafbece85b1bfe7677185a24de5032c5a9dc879daf",
+    "pdf_page": 12,
+    "printed_page": 11,
+    "figure": "図表11 地区別リゾートホテル",
+    "method": "pypdfのレイアウト抽出とPDF画像を目視照合。地区名とグラフ上の各年・ADR・OCC・RevPARの対応を確認。更新時はハッシュ変更を検出して停止。",
+    "population": "2021〜2025年度に継続提供したリゾート33ホテル。県内リゾートホテルの全数ではない。公表の地区定義を保持。恩納村周辺を村単独や北部全体に読み替えない。",
+    "rate_definition": "宿泊収入にはサービス料と分離不能な食事料金を含む。税の扱いはこの資料の定義欄に明示なし。45,000円条件の税・食事範囲も未指定。",
+    "districts": [
+      {
+        "id": "onna",
+        "name": "恩納村周辺",
+        "values": [
+          [
+            2023,
+            36056,
+            59.5,
+            21454
+          ],
+          [
+            2024,
+            38277,
+            65.8,
+            25189
+          ],
+          [
+            2025,
+            38009,
+            71.1,
+            27028
+          ]
+        ]
+      },
+      {
+        "id": "north_other",
+        "name": "北部（恩納村周辺除く）",
+        "values": [
+          [
+            2023,
+            20509,
+            71.3,
+            14629
+          ],
+          [
+            2024,
+            21595,
+            78.3,
+            16907
+          ],
+          [
+            2025,
+            22620,
+            78.4,
+            17744
+          ]
+        ]
+      },
+      {
+        "id": "central",
+        "name": "中部",
+        "values": [
+          [
+            2023,
+            25232,
+            65.7,
+            16581
+          ],
+          [
+            2024,
+            26207,
+            67.9,
+            17790
+          ],
+          [
+            2025,
+            26233,
+            74.3,
+            19488
+          ]
+        ]
+      },
+      {
+        "id": "islands",
+        "name": "宮古・八重山",
+        "values": [
+          [
+            2023,
+            33286,
+            59.3,
+            19752
+          ],
+          [
+            2024,
+            32826,
+            61.0,
+            20014
+          ],
+          [
+            2025,
+            33846,
+            62.5,
+            21153
+          ]
+        ]
+      }
+    ]
+  },
+  "area_context": [
+    {
+      "area_id": "036",
+      "area_name": "千葉県外房",
+      "pref_code": "12",
+      "year": 2025,
+      "month": 0,
+      "total_guest_nights": 2458000,
+      "inbound_guest_nights": 36230,
+      "municipalities": [
+        {
+          "municipality_code": "12210",
+          "name": "茂原市"
+        },
+        {
+          "municipality_code": "12421",
+          "name": "一宮町"
+        },
+        {
+          "municipality_code": "12422",
+          "name": "睦沢町"
+        },
+        {
+          "municipality_code": "12423",
+          "name": "長生村"
+        },
+        {
+          "municipality_code": "12424",
+          "name": "白子町"
+        },
+        {
+          "municipality_code": "12426",
+          "name": "長柄町"
+        },
+        {
+          "municipality_code": "12427",
+          "name": "長南町"
+        },
+        {
+          "municipality_code": "12213",
+          "name": "東金市"
+        },
+        {
+          "municipality_code": "12237",
+          "name": "山武市"
+        },
+        {
+          "municipality_code": "12402",
+          "name": "大網白里市"
+        },
+        {
+          "municipality_code": "12403",
+          "name": "九十九里町"
+        },
+        {
+          "municipality_code": "12409",
+          "name": "芝山町"
+        },
+        {
+          "municipality_code": "12410",
+          "name": "横芝光町"
+        },
+        {
+          "municipality_code": "12218",
+          "name": "勝浦市"
+        },
+        {
+          "municipality_code": "12238",
+          "name": "いすみ市"
+        },
+        {
+          "municipality_code": "12441",
+          "name": "大多喜町"
+        },
+        {
+          "municipality_code": "12443",
+          "name": "御宿町"
+        }
+      ],
+      "source_id": "D1-area-2025",
+      "facility_scope": "全施設。リゾート限定・4.5万円帯ではない",
+      "share_of_pref_all_facility_pct": 8.702671698968285,
+      "seasonality": {
+        "domestic_cv": 0.32846665061806496,
+        "inbound_cv": 0.22605432342455184,
+        "total_cv": 0.3241275889935216,
+        "inbound_to_domestic_cv": 0.68821088228955,
+        "combined_cv_reduction_pct": 1.3210052272821793,
+        "domestic_inbound_correlation": 0.1467334922768244,
+        "inbound_share_pct": 1.4735677263443965,
+        "foreign_share_in_domestic_low3_pct": 23.578133627829928,
+        "domestic_low3_occ": null,
+        "complete_months": 12
+      }
+    },
+    {
+      "area_id": "037",
+      "area_name": "千葉県内房",
+      "pref_code": "12",
+      "year": 2025,
+      "month": 0,
+      "total_guest_nights": 4034440,
+      "inbound_guest_nights": 110110,
+      "municipalities": [
+        {
+          "municipality_code": "12206",
+          "name": "木更津市"
+        },
+        {
+          "municipality_code": "12225",
+          "name": "君津市"
+        },
+        {
+          "municipality_code": "12226",
+          "name": "富津市"
+        },
+        {
+          "municipality_code": "12229",
+          "name": "袖ケ浦市"
+        },
+        {
+          "municipality_code": "12205",
+          "name": "館山市"
+        },
+        {
+          "municipality_code": "12223",
+          "name": "鴨川市"
+        },
+        {
+          "municipality_code": "12234",
+          "name": "南房総市"
+        },
+        {
+          "municipality_code": "12463",
+          "name": "鋸南町"
+        }
+      ],
+      "source_id": "D1-area-2025",
+      "facility_scope": "全施設。リゾート限定・4.5万円帯ではない",
+      "share_of_pref_all_facility_pct": 14.284136212036453,
+      "seasonality": {
+        "domestic_cv": 0.19113854518695225,
+        "inbound_cv": 0.23087437712722847,
+        "total_cv": 0.18649167815216258,
+        "inbound_to_domestic_cv": 1.207890208128406,
+        "combined_cv_reduction_pct": 2.43115119990297,
+        "domestic_inbound_correlation": 0.07604017828309645,
+        "inbound_share_pct": 2.7294922480139796,
+        "foreign_share_in_domestic_low3_pct": 25.517617144932803,
+        "domestic_low3_occ": null,
+        "complete_months": 12
+      }
+    },
+    {
+      "area_id": "127",
+      "area_name": "沖縄県北部",
+      "pref_code": "47",
+      "year": 2025,
+      "month": 0,
+      "total_guest_nights": 7088760,
+      "inbound_guest_nights": 1504940,
+      "municipalities": [
+        {
+          "municipality_code": "47209",
+          "name": "名護市"
+        },
+        {
+          "municipality_code": "47301",
+          "name": "国頭村"
+        },
+        {
+          "municipality_code": "47302",
+          "name": "大宜味村"
+        },
+        {
+          "municipality_code": "47303",
+          "name": "東村"
+        },
+        {
+          "municipality_code": "47306",
+          "name": "今帰仁村"
+        },
+        {
+          "municipality_code": "47308",
+          "name": "本部町"
+        },
+        {
+          "municipality_code": "47311",
+          "name": "恩納村"
+        },
+        {
+          "municipality_code": "47313",
+          "name": "宜野座村"
+        },
+        {
+          "municipality_code": "47314",
+          "name": "金武町"
+        },
+        {
+          "municipality_code": "47315",
+          "name": "伊江村"
+        },
+        {
+          "municipality_code": "47359",
+          "name": "伊平屋村"
+        },
+        {
+          "municipality_code": "47360",
+          "name": "伊是名村"
+        }
+      ],
+      "source_id": "D1-area-2025",
+      "facility_scope": "全施設。リゾート限定・4.5万円帯ではない",
+      "share_of_pref_all_facility_pct": 20.934225501933433,
+      "seasonality": {
+        "domestic_cv": 0.21586814473975177,
+        "inbound_cv": 0.21164940959291276,
+        "total_cv": 0.19601861973102294,
+        "inbound_to_domestic_cv": 0.980456888847935,
+        "combined_cv_reduction_pct": 9.195208043622738,
+        "domestic_inbound_correlation": 0.49012513005136094,
+        "inbound_share_pct": 21.23022926435653,
+        "foreign_share_in_domestic_low3_pct": 25.65250903678503,
+        "domestic_low3_occ": null,
+        "complete_months": 12
+      }
+    },
+    {
+      "area_id": "128",
+      "area_name": "沖縄県中部",
+      "pref_code": "47",
+      "year": 2025,
+      "month": 0,
+      "total_guest_nights": 8384410,
+      "inbound_guest_nights": 4172830,
+      "municipalities": [
+        {
+          "municipality_code": "47205",
+          "name": "宜野湾市"
+        },
+        {
+          "municipality_code": "47211",
+          "name": "沖縄市"
+        },
+        {
+          "municipality_code": "47213",
+          "name": "うるま市"
+        },
+        {
+          "municipality_code": "47324",
+          "name": "読谷村"
+        },
+        {
+          "municipality_code": "47325",
+          "name": "嘉手納町"
+        },
+        {
+          "municipality_code": "47326",
+          "name": "北谷町"
+        },
+        {
+          "municipality_code": "47327",
+          "name": "北中城村"
+        },
+        {
+          "municipality_code": "47328",
+          "name": "中城村"
+        },
+        {
+          "municipality_code": "47329",
+          "name": "西原町"
+        }
+      ],
+      "source_id": "D1-area-2025",
+      "facility_scope": "全施設。リゾート限定・4.5万円帯ではない",
+      "share_of_pref_all_facility_pct": 24.760484152470347,
+      "seasonality": {
+        "domestic_cv": 0.1961473986145871,
+        "inbound_cv": 0.25571297593477993,
+        "total_cv": 0.19533273132791745,
+        "inbound_to_domestic_cv": 1.3036776309087539,
+        "combined_cv_reduction_pct": 0.41533422947424015,
+        "domestic_inbound_correlation": 0.488731190718891,
+        "inbound_share_pct": 49.76891635785941,
+        "foreign_share_in_domestic_low3_pct": 20.13645415701095,
+        "domestic_low3_occ": null,
+        "complete_months": 12
+      }
+    },
+    {
+      "area_id": "129",
+      "area_name": "沖縄県南部",
+      "pref_code": "47",
+      "year": 2025,
+      "month": 0,
+      "total_guest_nights": 12507160,
+      "inbound_guest_nights": 3047860,
+      "municipalities": [
+        {
+          "municipality_code": "47201",
+          "name": "那覇市"
+        },
+        {
+          "municipality_code": "47208",
+          "name": "浦添市"
+        },
+        {
+          "municipality_code": "47210",
+          "name": "糸満市"
+        },
+        {
+          "municipality_code": "47212",
+          "name": "豊見城市"
+        },
+        {
+          "municipality_code": "47215",
+          "name": "南城市"
+        },
+        {
+          "municipality_code": "47348",
+          "name": "与那原町"
+        },
+        {
+          "municipality_code": "47350",
+          "name": "南風原町"
+        },
+        {
+          "municipality_code": "47353",
+          "name": "渡嘉敷村"
+        },
+        {
+          "municipality_code": "47354",
+          "name": "座間味村"
+        },
+        {
+          "municipality_code": "47355",
+          "name": "粟国村"
+        },
+        {
+          "municipality_code": "47356",
+          "name": "渡名喜村"
+        },
+        {
+          "municipality_code": "47357",
+          "name": "南大東村"
+        },
+        {
+          "municipality_code": "47358",
+          "name": "北大東村"
+        },
+        {
+          "municipality_code": "47361",
+          "name": "久米島町"
+        },
+        {
+          "municipality_code": "47362",
+          "name": "八重瀬町"
+        }
+      ],
+      "source_id": "D1-area-2025",
+      "facility_scope": "全施設。リゾート限定・4.5万円帯ではない",
+      "share_of_pref_all_facility_pct": 36.935614667270684,
+      "seasonality": {
+        "domestic_cv": 0.11047685333178335,
+        "inbound_cv": 0.15522635079325933,
+        "total_cv": 0.10792544476034716,
+        "inbound_to_domestic_cv": 1.4050576759919526,
+        "combined_cv_reduction_pct": 2.309450798506929,
+        "domestic_inbound_correlation": 0.5119095822828142,
+        "inbound_share_pct": 24.36892148177524,
+        "foreign_share_in_domestic_low3_pct": 22.576496295761615,
+        "domestic_low3_occ": null,
+        "complete_months": 12
+      }
+    },
+    {
+      "area_id": "130",
+      "area_name": "沖縄県石垣・宮古",
+      "pref_code": "47",
+      "year": 2025,
+      "month": 0,
+      "total_guest_nights": 5881730,
+      "inbound_guest_nights": 486060,
+      "municipalities": [
+        {
+          "municipality_code": "47214",
+          "name": "宮古島市"
+        },
+        {
+          "municipality_code": "47375",
+          "name": "多良間村"
+        },
+        {
+          "municipality_code": "47207",
+          "name": "石垣市"
+        },
+        {
+          "municipality_code": "47381",
+          "name": "竹富町"
+        },
+        {
+          "municipality_code": "47382",
+          "name": "与那国町"
+        }
+      ],
+      "source_id": "D1-area-2025",
+      "facility_scope": "全施設。リゾート限定・4.5万円帯ではない",
+      "share_of_pref_all_facility_pct": 17.369675678325535,
+      "seasonality": {
+        "domestic_cv": 0.1666513274077343,
+        "inbound_cv": 0.44209186269253875,
+        "total_cv": 0.18070292875816613,
+        "inbound_to_domestic_cv": 2.652795327641784,
+        "combined_cv_reduction_pct": -8.431736829825986,
+        "domestic_inbound_correlation": 0.7127374760282446,
+        "inbound_share_pct": 8.2637110786944,
+        "foreign_share_in_domestic_low3_pct": 11.967904536570313,
+        "domestic_low3_occ": null,
+        "complete_months": 12
+      }
+    }
+  ],
+  "area_context_monthly": [
+    {
+      "area_id": "036",
+      "month": 1,
+      "total_guest_nights": 133540,
+      "inbound_guest_nights": 3030
+    },
+    {
+      "area_id": "037",
+      "month": 1,
+      "total_guest_nights": 280090,
+      "inbound_guest_nights": 8510
+    },
+    {
+      "area_id": "127",
+      "month": 1,
+      "total_guest_nights": 411620,
+      "inbound_guest_nights": 102740
+    },
+    {
+      "area_id": "128",
+      "month": 1,
+      "total_guest_nights": 626940,
+      "inbound_guest_nights": 332020
+    },
+    {
+      "area_id": "129",
+      "month": 1,
+      "total_guest_nights": 841070,
+      "inbound_guest_nights": 177840
+    },
+    {
+      "area_id": "130",
+      "month": 1,
+      "total_guest_nights": 347470,
+      "inbound_guest_nights": 16420
+    },
+    {
+      "area_id": "036",
+      "month": 2,
+      "total_guest_nights": 157440,
+      "inbound_guest_nights": 2500
+    },
+    {
+      "area_id": "037",
+      "month": 2,
+      "total_guest_nights": 295290,
+      "inbound_guest_nights": 9840
+    },
+    {
+      "area_id": "127",
+      "month": 2,
+      "total_guest_nights": 467060,
+      "inbound_guest_nights": 84990
+    },
+    {
+      "area_id": "128",
+      "month": 2,
+      "total_guest_nights": 673080,
+      "inbound_guest_nights": 303950
+    },
+    {
+      "area_id": "129",
+      "month": 2,
+      "total_guest_nights": 968900,
+      "inbound_guest_nights": 211510
+    },
+    {
+      "area_id": "130",
+      "month": 2,
+      "total_guest_nights": 388060,
+      "inbound_guest_nights": 18600
+    },
+    {
+      "area_id": "036",
+      "month": 3,
+      "total_guest_nights": 188190,
+      "inbound_guest_nights": 2160
+    },
+    {
+      "area_id": "037",
+      "month": 3,
+      "total_guest_nights": 369310,
+      "inbound_guest_nights": 8200
+    },
+    {
+      "area_id": "127",
+      "month": 3,
+      "total_guest_nights": 603060,
+      "inbound_guest_nights": 84600
+    },
+    {
+      "area_id": "128",
+      "month": 3,
+      "total_guest_nights": 766690,
+      "inbound_guest_nights": 354290
+    },
+    {
+      "area_id": "129",
+      "month": 3,
+      "total_guest_nights": 1114560,
+      "inbound_guest_nights": 230330
+    },
+    {
+      "area_id": "130",
+      "month": 3,
+      "total_guest_nights": 528710,
+      "inbound_guest_nights": 21900
+    },
+    {
+      "area_id": "036",
+      "month": 4,
+      "total_guest_nights": 152890,
+      "inbound_guest_nights": 2380
+    },
+    {
+      "area_id": "037",
+      "month": 4,
+      "total_guest_nights": 290620,
+      "inbound_guest_nights": 10170
+    },
+    {
+      "area_id": "127",
+      "month": 4,
+      "total_guest_nights": 546210,
+      "inbound_guest_nights": 125520
+    },
+    {
+      "area_id": "128",
+      "month": 4,
+      "total_guest_nights": 664240,
+      "inbound_guest_nights": 368960
+    },
+    {
+      "area_id": "129",
+      "month": 4,
+      "total_guest_nights": 959680,
+      "inbound_guest_nights": 246560
+    },
+    {
+      "area_id": "130",
+      "month": 4,
+      "total_guest_nights": 477480,
+      "inbound_guest_nights": 39600
+    },
+    {
+      "area_id": "036",
+      "month": 5,
+      "total_guest_nights": 176960,
+      "inbound_guest_nights": 3020
+    },
+    {
+      "area_id": "037",
+      "month": 5,
+      "total_guest_nights": 326910,
+      "inbound_guest_nights": 10530
+    },
+    {
+      "area_id": "127",
+      "month": 5,
+      "total_guest_nights": 539760,
+      "inbound_guest_nights": 141710
+    },
+    {
+      "area_id": "128",
+      "month": 5,
+      "total_guest_nights": 610740,
+      "inbound_guest_nights": 359290
+    },
+    {
+      "area_id": "129",
+      "month": 5,
+      "total_guest_nights": 947620,
+      "inbound_guest_nights": 246790
+    },
+    {
+      "area_id": "130",
+      "month": 5,
+      "total_guest_nights": 501230,
+      "inbound_guest_nights": 49340
+    },
+    {
+      "area_id": "036",
+      "month": 6,
+      "total_guest_nights": 148800,
+      "inbound_guest_nights": 3130
+    },
+    {
+      "area_id": "037",
+      "month": 6,
+      "total_guest_nights": 293020,
+      "inbound_guest_nights": 10920
+    },
+    {
+      "area_id": "127",
+      "month": 6,
+      "total_guest_nights": 491480,
+      "inbound_guest_nights": 141610
+    },
+    {
+      "area_id": "128",
+      "month": 6,
+      "total_guest_nights": 681290,
+      "inbound_guest_nights": 377510
+    },
+    {
+      "area_id": "129",
+      "month": 6,
+      "total_guest_nights": 920320,
+      "inbound_guest_nights": 263470
+    },
+    {
+      "area_id": "130",
+      "month": 6,
+      "total_guest_nights": 544790,
+      "inbound_guest_nights": 41820
+    },
+    {
+      "area_id": "036",
+      "month": 7,
+      "total_guest_nights": 264590,
+      "inbound_guest_nights": 5110
+    },
+    {
+      "area_id": "037",
+      "month": 7,
+      "total_guest_nights": 389900,
+      "inbound_guest_nights": 11970
+    },
+    {
+      "area_id": "127",
+      "month": 7,
+      "total_guest_nights": 723110,
+      "inbound_guest_nights": 139520
+    },
+    {
+      "area_id": "128",
+      "month": 7,
+      "total_guest_nights": 864890,
+      "inbound_guest_nights": 428470
+    },
+    {
+      "area_id": "129",
+      "month": 7,
+      "total_guest_nights": 1059960,
+      "inbound_guest_nights": 263850
+    },
+    {
+      "area_id": "130",
+      "month": 7,
+      "total_guest_nights": 589040,
+      "inbound_guest_nights": 47170
+    },
+    {
+      "area_id": "036",
+      "month": 8,
+      "total_guest_nights": 399060,
+      "inbound_guest_nights": 2630
+    },
+    {
+      "area_id": "037",
+      "month": 8,
+      "total_guest_nights": 529610,
+      "inbound_guest_nights": 9530
+    },
+    {
+      "area_id": "127",
+      "month": 8,
+      "total_guest_nights": 857220,
+      "inbound_guest_nights": 170300
+    },
+    {
+      "area_id": "128",
+      "month": 8,
+      "total_guest_nights": 919070,
+      "inbound_guest_nights": 421130
+    },
+    {
+      "area_id": "129",
+      "month": 8,
+      "total_guest_nights": 1273420,
+      "inbound_guest_nights": 353130
+    },
+    {
+      "area_id": "130",
+      "month": 8,
+      "total_guest_nights": 661220,
+      "inbound_guest_nights": 72760
+    },
+    {
+      "area_id": "036",
+      "month": 9,
+      "total_guest_nights": 219800,
+      "inbound_guest_nights": 3030
+    },
+    {
+      "area_id": "037",
+      "month": 9,
+      "total_guest_nights": 313340,
+      "inbound_guest_nights": 9420
+    },
+    {
+      "area_id": "127",
+      "month": 9,
+      "total_guest_nights": 608430,
+      "inbound_guest_nights": 137340
+    },
+    {
+      "area_id": "128",
+      "month": 9,
+      "total_guest_nights": 802890,
+      "inbound_guest_nights": 426230
+    },
+    {
+      "area_id": "129",
+      "month": 9,
+      "total_guest_nights": 1097030,
+      "inbound_guest_nights": 279010
+    },
+    {
+      "area_id": "130",
+      "month": 9,
+      "total_guest_nights": 491760,
+      "inbound_guest_nights": 51610
+    },
+    {
+      "area_id": "036",
+      "month": 10,
+      "total_guest_nights": 181010,
+      "inbound_guest_nights": 3130
+    },
+    {
+      "area_id": "037",
+      "month": 10,
+      "total_guest_nights": 298610,
+      "inbound_guest_nights": 9420
+    },
+    {
+      "area_id": "127",
+      "month": 10,
+      "total_guest_nights": 740220,
+      "inbound_guest_nights": 166900
+    },
+    {
+      "area_id": "128",
+      "month": 10,
+      "total_guest_nights": 837600,
+      "inbound_guest_nights": 461110
+    },
+    {
+      "area_id": "129",
+      "month": 10,
+      "total_guest_nights": 1166970,
+      "inbound_guest_nights": 289540
+    },
+    {
+      "area_id": "130",
+      "month": 10,
+      "total_guest_nights": 571320,
+      "inbound_guest_nights": 71500
+    },
+    {
+      "area_id": "036",
+      "month": 11,
+      "total_guest_nights": 209400,
+      "inbound_guest_nights": 2780
+    },
+    {
+      "area_id": "037",
+      "month": 11,
+      "total_guest_nights": 335030,
+      "inbound_guest_nights": 8410
+    },
+    {
+      "area_id": "127",
+      "month": 11,
+      "total_guest_nights": 594710,
+      "inbound_guest_nights": 105550
+    },
+    {
+      "area_id": "128",
+      "month": 11,
+      "total_guest_nights": 501280,
+      "inbound_guest_nights": 190920
+    },
+    {
+      "area_id": "129",
+      "month": 11,
+      "total_guest_nights": 1138270,
+      "inbound_guest_nights": 242360
+    },
+    {
+      "area_id": "130",
+      "month": 11,
+      "total_guest_nights": 430340,
+      "inbound_guest_nights": 32180
+    },
+    {
+      "area_id": "036",
+      "month": 12,
+      "total_guest_nights": 226300,
+      "inbound_guest_nights": 3320
+    },
+    {
+      "area_id": "037",
+      "month": 12,
+      "total_guest_nights": 312720,
+      "inbound_guest_nights": 3200
+    },
+    {
+      "area_id": "127",
+      "month": 12,
+      "total_guest_nights": 505880,
+      "inbound_guest_nights": 104180
+    },
+    {
+      "area_id": "128",
+      "month": 12,
+      "total_guest_nights": 435700,
+      "inbound_guest_nights": 148950
+    },
+    {
+      "area_id": "129",
+      "month": 12,
+      "total_guest_nights": 1019360,
+      "inbound_guest_nights": 243470
+    },
+    {
+      "area_id": "130",
+      "month": 12,
+      "total_guest_nights": 350320,
+      "inbound_guest_nights": 23150
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "JHR-2025-data",
+      "title": "JHR 2025年12月期 保有物件データ",
+      "url": "https://www.jhrth.co.jp/file/term-fbece6506ec162937220ce3de0088f6b962ca0b9.xlsx",
+      "landing_url": "https://www.jhrth.co.jp/ja/ir/library.html",
+      "format": "xlsx",
+      "usage": "地域別の実現ADR・稼働率と開示範囲を確認。関東は成田等、沖縄は那覇を含み、房総・沖縄リゾートの価格比較へは不採用",
+      "checked_at": "2026-12-15T15:32:32.385236+00:00",
+      "final_url": "https://www.jhrth.co.jp/file/term-fbece6506ec162937220ce3de0088f6b962ca0b9.xlsx",
+      "downloaded_at": "2026-12-15T15:32:32.385236+00:00",
+      "bytes": 205699,
+      "sha256": "90360f064bd946b990e8291fb343bbc8f2fff2d451b01836898795da4e2d57ee",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "last_modified": "Wed, 25 Feb 2026 07:04:35 GMT",
+      "processed_at": "2026-12-15T16:17:11.593149+00:00",
+      "status": "取得済み",
+      "local_path": "data/raw/area_feasibility/JHR-2025-data.xlsx"
+    },
+    {
+      "source_id": "JHR-2025-report",
+      "title": "JHR 2025年12月期 決算説明資料",
+      "url": "https://www.jhrth.co.jp/file/term-12fa38e3251b4026cafca8eecc1a9333d9b6f4ea.pdf",
+      "landing_url": "https://www.jhrth.co.jp/ja/ir/library.html",
+      "format": "pdf",
+      "usage": "ADRの定義・商品・ホテル別の運営実績を原表で照合",
+      "checked_at": "2026-12-15T15:32:33.023382+00:00",
+      "final_url": "https://www.jhrth.co.jp/file/term-12fa38e3251b4026cafca8eecc1a9333d9b6f4ea.pdf",
+      "downloaded_at": "2026-12-15T15:32:33.023382+00:00",
+      "bytes": 5539862,
+      "sha256": "e6d1ce7ee439ca321cbc170b8d90e113accd68d4139259111ec08152013e1265",
+      "content_type": "application/pdf",
+      "last_modified": "Tue, 24 Mar 2026 07:03:56 GMT",
+      "processed_at": "2026-12-15T16:17:11.595461+00:00",
+      "status": "取得済み",
+      "local_path": "data/raw/area_feasibility/JHR-2025-report.pdf",
+      "pdf_page_count": 67
+    },
+    {
+      "source_id": "JHR-2025-financial",
+      "title": "JHR 2025年12月期 決算短信",
+      "url": "https://www.jhrth.co.jp/file/term-765462eb8ca03d5352b9c24274dcf914f90e6b4a.pdf",
+      "landing_url": "https://www.jhrth.co.jp/ja/ir/library.html",
+      "format": "pdf",
+      "usage": "宿泊部門売上・サービス料・料飲別の定義と実績の区別",
+      "checked_at": "2026-12-15T15:32:35.779076+00:00",
+      "final_url": "https://www.jhrth.co.jp/file/term-765462eb8ca03d5352b9c24274dcf914f90e6b4a.pdf",
+      "downloaded_at": "2026-12-15T15:32:35.779076+00:00",
+      "bytes": 965139,
+      "sha256": "7dedb2438a7c4db24f0a3ddac6174c320668f77d9351a4e43cfde9c608722408",
+      "content_type": "application/pdf",
+      "last_modified": "Wed, 25 Feb 2026 07:04:35 GMT",
+      "processed_at": "2026-12-15T16:17:14.015236+00:00",
+      "status": "取得済み",
+      "local_path": "data/raw/area_feasibility/JHR-2025-financial.pdf",
+      "pdf_page_count": 57
+    },
+    {
+      "source_id": "INV-2025-data",
+      "title": "インヴィンシブル2025年12月期 決算データ",
+      "url": "https://www.invincible-inv.co.jp/ir/upd/Invincible_Dec2025_JPN_Data_final.xlsx",
+      "landing_url": "https://www.invincible-inv.co.jp/ir/library.html",
+      "format": "xlsx",
+      "usage": "国内リゾート物件の実現価格と稼働率。期間・対象が合うものだけ比較",
+      "checked_at": "2026-12-15T15:39:09.866756+00:00",
+      "final_url": "https://www.invincible-inv.co.jp/ir/upd/Invincible_Dec2025_JPN_Data_final.xlsx",
+      "downloaded_at": "2026-12-15T15:39:09.866756+00:00",
+      "bytes": 493358,
+      "sha256": "e0b0d174f99fe6968daca8147c578ce00a3ffc425219666c98d5d6231ef1a049",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "last_modified": "Wed, 25 Mar 2026 06:31:40 GMT",
+      "transport": "Python urllib / default certificate verification",
+      "processed_at": "2026-12-15T16:17:14.205738+00:00",
+      "status": "取得済み",
+      "local_path": "data/raw/area_feasibility/INV-2025-data.xlsx"
+    },
+    {
+      "source_id": "OFC-2025-hotels",
+      "title": "沖縄振興開発金融公庫 2025年度県内主要ホテルの稼働状況",
+      "url": "https://www.okinawakouko.go.jp/userfiles/files/autoupload/2026/04/1793247928.pdf",
+      "landing_url": "https://www.okinawakouko.go.jp/report/research/re002/",
+      "format": "pdf",
+      "usage": "リゾートホテルの実現ADR・稼働率・月次季節性・標本範囲。暦年2025年とは期間が異なる",
+      "checked_at": "2026-12-15T15:32:36.208240+00:00",
+      "final_url": "https://www.okinawakouko.go.jp/userfiles/files/autoupload/2026/04/1793247928.pdf",
+      "downloaded_at": "2026-12-15T15:32:36.208240+00:00",
+      "bytes": 1188583,
+      "sha256": "0c99c5ff466fc835b712bfcafbece85b1bfe7677185a24de5032c5a9dc879daf",
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 29 Oct 2026 04:26:35 GMT",
+      "processed_at": "2026-12-15T16:17:15.260216+00:00",
+      "status": "取得済み",
+      "local_path": "data/raw/area_feasibility/OFC-2025-hotels.pdf",
+      "pdf_page_count": 13
+    },
+    {
+      "source_id": "CHIBA-2025-tourism",
+      "title": "千葉県2025年観光入込 速報資料",
+      "url": "https://www.pref.chiba.lg.jp/kankou/press/2026/documents/r7sokuhou.pdf",
+      "landing_url": "https://www.pref.chiba.lg.jp/kankou/press/2026/r7.html",
+      "format": "pdf",
+      "usage": "県内エリアの宿泊需要と外国人需要の偏在。日帰り入込を宿泊需要に混ぜない",
+      "checked_at": "2026-12-15T15:32:36.773040+00:00",
+      "final_url": "https://www.pref.chiba.lg.jp/kankou/press/2026/documents/r7sokuhou.pdf",
+      "downloaded_at": "2026-12-15T15:32:36.773040+00:00",
+      "bytes": 220006,
+      "sha256": "d9ee0a7d170b24c77e60929339757fa4b34a310452d891ee743f432bc0e879ae",
+      "content_type": "application/pdf",
+      "last_modified": "Fri, 23 Oct 2026 05:00:04 GMT",
+      "processed_at": "2026-12-15T16:17:15.620309+00:00",
+      "status": "取得済み",
+      "local_path": "data/raw/area_feasibility/CHIBA-2025-tourism.pdf",
+      "pdf_page_count": 4
+    },
+    {
+      "source_id": "LAND-EBA-index",
+      "title": "エバクラコ 公開土地物件一覧",
+      "url": "https://www.eba-kurako.com/category/property/land",
+      "landing_url": "https://www.eba-kurako.com/category/property/land",
+      "format": "html",
+      "usage": "価格・面積・地域が公開された土地の一次探索。売出値であり成約・取得可能性・ホテル建築可否は未確認",
+      "checked_at": "2026-12-15T15:32:37.869915+00:00",
+      "final_url": "https://www.eba-kurako.com/category/property/land",
+      "downloaded_at": "2026-12-15T15:32:37.869915+00:00",
+      "bytes": 185718,
+      "sha256": "14549532bcfc66af12d7d10998d47c34814ce38aa2b69016dd6d8ea5eac0ad67",
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "processed_at": "2026-12-15T16:17:15.887239+00:00",
+      "status": "取得済み",
+      "local_path": "data/raw/area_feasibility/LAND-EBA-index.html"
+    },
+    {
+      "source_id": "LAND-SHIRAHAMA",
+      "title": "南房総市白浜町滝口29,861㎡ 売地掲載ページ",
+      "url": "https://mapfan.com/realestate/buy-land/address/12234%3A034000/properties",
+      "landing_url": "https://mapfan.com/realestate/buy-land/address/12234%3A034000/properties",
+      "format": "html",
+      "usage": "3万㎡より小さい土地を丸めて適格扱いしない。原本を取得できなければ検索結果だけから数値を採用しない",
+      "checked_at": "2026-12-15T15:32:39.329938+00:00",
+      "final_url": "https://mapfan.com/realestate/buy-land/address/12234%3A034000/properties",
+      "downloaded_at": "2026-12-15T15:32:39.329938+00:00",
+      "bytes": 384033,
+      "sha256": "2c492b389d113cdce3c50a6cc5452ed4544a8ae2c1974334b38aebde9938bb88",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "processed_at": "2026-12-15T16:17:15.914508+00:00",
+      "status": "取得済み",
+      "local_path": "data/raw/area_feasibility/LAND-SHIRAHAMA.html"
+    },
+    {
+      "source_id": "LAND-ISHIGAKI",
+      "title": "石垣市平久保38,042.03㎡ 売地掲載ページ",
+      "url": "https://www.e-uchina.net/bukken/tochi/t-7987-6250610-0565/detail.html",
+      "landing_url": "https://www.e-uchina.net/bukken/tochi/t-7987-6250610-0565/detail.html",
+      "format": "html",
+      "usage": "大規模土地の売出総額と面積。全筆一括か分割可か、現況と時点を確認。ホテル建設許可の証明ではない",
+      "checked_at": "2026-12-15T15:32:39.618493+00:00",
+      "final_url": "https://www.e-uchina.net/bukken/tochi/t-7987-6250610-0565/detail.html",
+      "downloaded_at": "2026-12-15T15:32:39.618493+00:00",
+      "bytes": 76139,
+      "sha256": "9ad16aa128b61a8d5455b36242baef2f38a11318d6eef4afb77e0b74a83bf033",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "processed_at": "2026-12-15T16:17:15.927510+00:00",
+      "status": "取得済み",
+      "local_path": "data/raw/area_feasibility/LAND-ISHIGAKI.html"
+    },
+    {
+      "source_id": "INV-2025H1-data",
+      "title": "インヴィンシブル2025年6月期 決算データ",
+      "url": "https://www.invincible-inv.co.jp/ir/upd/Invincible_Jun2025_JPN_Data.xlsx",
+      "landing_url": "https://www.invincible-inv.co.jp/ir/library.html",
+      "format": "xlsx",
+      "usage": "フサキ等の1〜6月実績。下期だけを通年とせず、客室収入と室泊分母から年間を合算",
+      "checked_at": "2026-12-15T15:41:43.121378+00:00",
+      "final_url": "https://www.invincible-inv.co.jp/ir/upd/Invincible_Jun2025_JPN_Data.xlsx",
+      "downloaded_at": "2026-12-15T15:41:43.121378+00:00",
+      "bytes": 486008,
+      "sha256": "fdbb844f857210d6265f38b1781e7b1fff7f11fe65bf45b5ff53f5795ef11607",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "last_modified": "Wed, 17 Sep 2025 00:38:35 GMT",
+      "transport": "Python urllib / default certificate verification",
+      "processed_at": "2026-12-15T16:17:14.208197+00:00",
+      "status": "取得済み",
+      "local_path": "data/raw/area_feasibility/INV-2025H1-data.xlsx"
+    },
+    {
+      "source_id": "NHR-2025-hotel",
+      "title": "日本ホテル＆レジデンシャル投資法人2025年11月期 決算短信",
+      "url": "https://nhr-reit.com/file/ir_library_term-2fe0a49e6a34e4996bcaf0531e9586c83b5f18e1.pdf",
+      "landing_url": "https://nhr-reit.com/ir/library.html",
+      "format": "pdf",
+      "usage": "君津の森の個別ADR・客室稼働率・規模・売却で途切れた期間を照合。小規模施設の実績を180室へ直結しない",
+      "checked_at": "2026-12-15T15:41:44.311679+00:00",
+      "final_url": "https://nhr-reit.com/file/ir_library_term-2fe0a49e6a34e4996bcaf0531e9586c83b5f18e1.pdf",
+      "downloaded_at": "2026-12-15T15:41:44.311679+00:00",
+      "bytes": 623813,
+      "sha256": "a920a1b38fbae719d009b56410d2c60c2fd80e567a874e1a11c47ac349b475ee",
+      "content_type": null,
+      "last_modified": null,
+      "transport": "Windows Invoke-WebRequest / native certificate verification",
+      "processed_at": "2026-12-15T16:17:14.210197+00:00",
+      "status": "取得済み",
+      "local_path": "data/raw/area_feasibility/NHR-2025-hotel.pdf",
+      "pdf_page_count": 54
+    },
+    {
+      "source_id": "NHR-2025May-hotel",
+      "title": "日本ホテル＆レジデンシャル2025年5月期 決算短信",
+      "url": "https://nhr-reit.com/file/news-59331f2215065ea1e63bdb08297af40323b80aa8.pdf",
+      "landing_url": "https://nhr-reit.com/",
+      "format": "pdf",
+      "usage": "君津の森の2024年6月〜2025年5月の完全な12か月。2025年暦年とは区別",
+      "checked_at": "2026-12-15T15:54:26.356042+00:00",
+      "final_url": "https://nhr-reit.com/file/news-59331f2215065ea1e63bdb08297af40323b80aa8.pdf",
+      "downloaded_at": "2026-12-15T15:54:26.356042+00:00",
+      "bytes": 614494,
+      "sha256": "af31f5486b620b04a96e7dce379785a2e84830ce3fbb47f9829ea5a2bc336d27",
+      "content_type": "application/pdf",
+      "last_modified": "Wed, 23 Jul 2025 07:04:02 GMT",
+      "transport": "Python urllib / default certificate verification",
+      "processed_at": "2026-12-15T16:17:14.389709+00:00",
+      "status": "取得済み",
+      "local_path": "data/raw/area_feasibility/NHR-2025May-hotel.pdf",
+      "pdf_page_count": 50
+    },
+    {
+      "source_id": "NHR-2024-filing",
+      "title": "日本ホテル＆レジデンシャル2024年11月期 有価証券報告書",
+      "url": "https://nhr-reit.com/file/ir_library_term-dd26c2f64ca55d216876a2eb02ef4e6f30d9c1f0.pdf",
+      "landing_url": "https://nhr-reit.com/",
+      "format": "pdf",
+      "usage": "君津の森の41室・所在地と敷地を照合。建物込みの取得額を更地価格と扱わない",
+      "checked_at": "2026-12-15T15:54:27.509470+00:00",
+      "final_url": "https://nhr-reit.com/file/ir_library_term-dd26c2f64ca55d216876a2eb02ef4e6f30d9c1f0.pdf",
+      "downloaded_at": "2026-12-15T15:54:27.509470+00:00",
+      "bytes": 3585530,
+      "sha256": "7ddf7389aca1968d7ee196ee231f7c004ce11089adaea1926a71aeafefd7c1f1",
+      "content_type": "application/pdf",
+      "last_modified": "Tue, 25 Feb 2025 07:09:24 GMT",
+      "transport": "Python urllib / default certificate verification",
+      "processed_at": "2026-12-15T16:17:14.573604+00:00",
+      "status": "取得済み",
+      "local_path": "data/raw/area_feasibility/NHR-2024-filing.pdf",
+      "pdf_page_count": 214
+    }
+  ],
+  "context_source": {
+    "url": "https://www.mlit.go.jp/kankocho/content/002015008.xlsx",
+    "downloaded_at": "2026-12-15T14:25:08.492541+00:00",
+    "sha256": "6c90c808215a1adfafe1a65683a382aa482fbd05c6d386402a2130ea8e1fe566",
+    "bytes": 194508,
+    "etag": "\"2f7cc-65822aa40c73d\"",
+    "last_modified": "Mon, 03 Aug 2026 11:16:08 GMT",
+    "source_id": "D1-area-2025",
+    "title": "宿泊旅行統計2025 広域市町村130区分",
+    "landing_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+    "local_path": "data/raw/stay_area_2025.xlsx",
+    "usage": "県内の需要偏在を確認する全施設参考表"
+  },
+  "exclusions": [
+    {
+      "source_id": "JHR-2025-data",
+      "reason": "関東（東京除く）は成田・横浜等、沖縄は那覇を含む地域集計。房総やリゾート限定のADRに代入しない。"
+    },
+    {
+      "source_id": "JHR-2025-report",
+      "reason": "個別ホテルのADR・稼働率が得られない。NOIや鑑定利回りをホテル客室の投資式へ代入しない。"
+    }
+  ],
+  "rules": [
+    "45,000円固定時の稼働率を価格差だけから予測しない。価格弾力性・自社獲得率は未推計。",
+    "RevPAR÷45,000円は同じ売上になる稼働率の換算で、将来予測・下限・保守的推定ではない。",
+    "小規模施設の高稼働を180室へ拡張せず、下期を通年として扱わない。",
+    "売出総額を成約額と呼ばず、面積不足・成約済・エリア外は採否理由を表示。全体購入ケースは広告総額全額を使う。"
+  ]
+}
